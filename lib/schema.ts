@@ -58,7 +58,7 @@ export const organizationGraph = {
       name: site.founder,
       jobTitle: "Founder",
       description:
-        "Founder of LaverageAI and an approved Anthropic SMB trainer. Delivers hands-on AI workshops and implementation for small and medium businesses.",
+        "Software engineer and founder of LaverageAI. Women in STEM Excellence Award recipient, Silicon Valley Fellowship alumna, keynote speaker, and an approved Anthropic SMB trainer. Helps small and medium businesses put AI to work.",
       worksFor: { "@id": orgId },
       url: site.url,
       email: site.email,

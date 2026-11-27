@@ -2,6 +2,7 @@ import type { FaqItem, GalleryPhoto, NavLink, ProcessStep, Service, Testimonial,
 
 export const navLinks: NavLink[] = [
   { label: "Services", href: "/#services" },
+  { label: "Founder", href: "/#founder" },
   { label: "Process", href: "/#process" },
   { label: "Workshops", href: "/#workshops" },
   { label: "Feedback", href: "/#feedback" },

@@ -2,6 +2,7 @@ import { Anthropic } from "@/components/sections/Anthropic";
 import { Contact } from "@/components/sections/Contact";
 import { FAQ } from "@/components/sections/FAQ";
 import { Feedback } from "@/components/sections/Feedback";
+import { Founder } from "@/components/sections/Founder";
 import { Hero } from "@/components/sections/Hero";
 import { Process } from "@/components/sections/Process";
 import { Services } from "@/components/sections/Services";
@@ -21,6 +22,7 @@ export default function Home() {
       <Process />
       <Workshops />
       <Feedback />
+      <Founder />
       <Contact />
       <FAQ />
     </>

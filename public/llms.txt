@@ -4,7 +4,7 @@
 
 LaverageAI helps teams without a technical background adopt AI through hands-on workshops, workflow implementation, and AI strategy. Sessions are built around the work the team already does, not generic prompting theory.
 
-Founder: Basma Kaanane, approved Anthropic SMB trainer.
+Founder: Basma Kaanane, software engineer, Women in STEM Excellence Award recipient, Silicon Valley Fellowship alumna, keynote speaker, and approved Anthropic SMB trainer.
 
 ## What we do
 
@@ -23,7 +23,7 @@ Small and medium businesses, founders, and teams that want AI to save time on re
 
 ## Pages
 
-- [Home](https://www.laverageai.com/): services, process, workshops, feedback, contact, FAQ
+- [Home](https://www.laverageai.com/): services, founder, process, workshops, feedback, contact, FAQ
 - [Turn Claude into your reel editor](https://www.laverageai.com/claude-editor-instructions): beginner guide to editing vertical reels with Claude Code and free local tools
 - [Privacy](https://www.laverageai.com/privacy)
 - [Terms](https://www.laverageai.com/terms)
