@@ -39,8 +39,8 @@ export function Anthropic() {
             <p className="mt-5 max-w-2xl text-base leading-relaxed text-muted sm:text-lg">
               LaverageAI is an approved Anthropic SMB organization, selected for Anthropic’s 2026
               Claude SMB Trainer Program in New York City, receiving direct training to help
-              businesses adopt Claude, improve workflows, increase productivity, and implement AI
-              responsibly.
+              businesses adopt AI and get a return they can measure: hours back every week, a lower
+              cost to get the work done, and more output from the team they already have.
             </p>
           </div>
         </div>
