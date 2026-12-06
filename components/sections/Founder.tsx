@@ -72,8 +72,8 @@ export function Founder() {
             <p className="mt-6 max-w-xl text-base leading-relaxed text-muted sm:text-lg">
               Basma is a tech entrepreneur and software engineer with a natural curiosity for
               technology, business, education and the intersection of the three. She has worn many
-              hats throughout her career, exploring everything from full-stack development to
-              agentic AI and physical AI. Her experience has shaped her ability to look beyond the
+              hats throughout her career, working extensively across full-stack development,
+              agentic AI, and physical AI. Her experience has shaped her ability to look beyond the
               technology itself and understand how it can solve real-world problems.
             </p>
             <p className="mt-5 max-w-xl text-base leading-relaxed text-muted sm:text-lg">
