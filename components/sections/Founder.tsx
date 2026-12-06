@@ -67,24 +67,7 @@ export function Founder() {
           </h2>
         </Reveal>
 
-        <Reveal delay={0.06} className="mt-10 sm:mt-12">
-          <div className="flex flex-wrap items-center gap-x-7 gap-y-4 border-y border-line py-6 sm:gap-x-10 sm:py-8">
-            {founderLogos.map((logo) => (
-              <Image
-                key={logo.src}
-                src={logo.src}
-                alt={logo.alt}
-                width={logo.width}
-                height={logo.height}
-                quality={100}
-                unoptimized
-                className={logo.className}
-              />
-            ))}
-          </div>
-        </Reveal>
-
-        <div className="relative mt-12 grid items-start gap-10 lg:mt-10 lg:grid-cols-[minmax(0,24rem)_minmax(0,1fr)] lg:gap-16 xl:grid-cols-[minmax(0,26rem)_minmax(0,1fr)] xl:gap-20">
+        <div className="relative mt-12 grid items-start gap-10 lg:mt-14 lg:grid-cols-[minmax(0,24rem)_minmax(0,1fr)] lg:gap-16 xl:grid-cols-[minmax(0,26rem)_minmax(0,1fr)] xl:gap-20">
           <Reveal className="relative z-10 mx-auto w-full max-w-md lg:mx-0 lg:max-w-none">
             <div className="relative">
               <div className="pointer-events-none absolute -inset-3 border border-line sm:-inset-4" />
@@ -108,7 +91,22 @@ export function Founder() {
           </Reveal>
 
           <div className="min-w-0">
-            <Reveal delay={0.1}>
+            <Reveal delay={0.06} className="flex flex-wrap items-center gap-x-5 gap-y-3 sm:gap-x-6">
+              {founderLogos.map((logo) => (
+                <Image
+                  key={logo.src}
+                  src={logo.src}
+                  alt={logo.alt}
+                  width={logo.width}
+                  height={logo.height}
+                  quality={100}
+                  unoptimized
+                  className={logo.className}
+                />
+              ))}
+            </Reveal>
+
+            <Reveal delay={0.1} className="mt-8 sm:mt-10">
               <p className="max-w-2xl text-lg leading-relaxed text-fg/90 sm:text-xl">
                 Basma is a tech entrepreneur and software engineer with a natural curiosity for
                 technology, business, education and the intersection of the three. She has worn many
