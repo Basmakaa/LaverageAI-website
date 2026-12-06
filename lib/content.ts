@@ -210,31 +210,31 @@ export const faqs: FaqItem[] = [
   {
     question: "What can LaverageAI help our team achieve?",
     answer:
-      "We help your team use AI to work more efficiently, reduce repetitive tasks, and improve everyday workflows. Before each session, we look for practical opportunities within your organization to save your team time and money, ensuring the training addresses real needs and delivers tangible value.",
+      "We help small and medium businesses put AI into the work they already do: drafting, research, customer follow-up, reporting, and other repetitive tasks. The goal is measurable return: hours back each week, less cost to get the work done, and more output from the team you already have.",
   },
   {
     question: "Are your workshops customized to our business?",
     answer:
-      "Yes. We tailor each workshop to your team, industry, challenges, and existing workflows. Whenever possible, we use real examples from your organization so employees leave with skills they can apply immediately.",
+      "Yes. Every workshop starts from your tools, roles, and real tasks, not a generic prompting deck. We map where time is lost, then train people on examples from your business so they leave with workflows they can use the same day.",
   },
   {
     question: "Does our team need prior AI experience?",
     answer:
-      "Not at all. Our sessions are designed to make AI clear and approachable, even for complete beginners. We adapt the content to your team’s experience level and explain everything without unnecessary technical jargon.",
+      "No. Most of the teams we train are new to AI. Sessions are built for non-technical people, explained in plain language, and paced to your team’s comfort level.",
   },
   {
     question: "What does a typical engagement include?",
     answer:
-      "It may include a discovery session, workflow assessment, customized training, hands-on exercises, practical resources, and clear recommendations for next steps. The format is adapted to your organization’s needs and goals.",
+      "A typical path is discovery, opportunity mapping, hands-on training or implementation, then enablement so the change sticks. That can mean a workshop, role-specific Claude or ChatGPT training, workflow automation, custom assistants, or ongoing advisory, depending on what will move the needle first.",
   },
   {
     question: "How do you handle privacy and responsible AI use?",
     answer:
-      "Privacy and responsible adoption are built into our training. We help teams understand what information should never be entered into AI tools, how to evaluate outputs, and how to establish clear internal guidelines for safe and accountable use.",
+      "Privacy is built into every engagement. We work with Canadian businesses under PIPEDA expectations: you keep control of your accounts and customer data, we never ask for passwords, and we review what personal information each workflow should and should not touch. Training also covers safe-use rules, what never goes into AI tools, and how to judge outputs before they leave the building. This is practical guidance for your team, not legal advice.",
   },
   {
     question: "Do you provide implementation support after the training?",
     answer:
-      "Yes. Beyond workshops, we can help your team turn opportunities into practical workflows, automations, internal resources, or custom AI solutions. The level of implementation support depends on your needs and project scope.",
+      "Yes. Workshops are often the start, not the finish. We can help turn what the team learned into working automations, internal assistants, documented workflows, and follow-up coaching so AI becomes part of everyday work instead of a one-off session.",
   },
 ];
