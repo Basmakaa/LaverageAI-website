@@ -104,7 +104,7 @@ export const workshops: Workshop[] = [
   },
   {
     audience: "EINC",
-    title: "Claude for Small Businesses",
+    title: "Claude Your HR Team",
     description:
       "Everyday Claude workflows for a small HR team: drafting, summarising, organising information and improving quality without technical complexity.",
     topics: ["Drafting", "Summarising", "Policy review", "Data handling"],
@@ -114,6 +114,21 @@ export const workshops: Workshop[] = [
     logoBox: {
       padding: "8px",
       background: "#ffffff",
+    },
+  },
+  {
+    audience: "University of Toronto",
+    title: "Get your hours back with Claude",
+    description:
+      "A hands-on workshop for small and medium business owners to automate the tasks that eat their week, exploring Claude SMB plugin workflows.",
+    topics: ["Automation", "SMB plugins", "Time-saving workflows", "Hands-on practice"],
+    logo: "/logos/claude-for-small-businesses.jpg",
+    logoAlt: "Claude for Small Businesses",
+    logoLayout: "mark",
+    logoBox: {
+      padding: "0",
+      background: "#d97757",
+      fit: "cover",
     },
   },
 ];
