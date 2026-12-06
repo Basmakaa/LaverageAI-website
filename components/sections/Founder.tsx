@@ -84,8 +84,8 @@ export function Founder() {
           </div>
         </Reveal>
 
-        <div className="relative mt-12 grid items-end gap-10 lg:mt-0 lg:grid-cols-[minmax(0,24rem)_minmax(0,1fr)] lg:gap-16 xl:grid-cols-[minmax(0,26rem)_minmax(0,1fr)] xl:gap-20">
-          <Reveal className="relative z-10 mx-auto w-full max-w-md lg:mx-0 lg:max-w-none lg:-mt-8">
+        <div className="relative mt-12 grid items-start gap-10 lg:mt-10 lg:grid-cols-[minmax(0,24rem)_minmax(0,1fr)] lg:gap-16 xl:grid-cols-[minmax(0,26rem)_minmax(0,1fr)] xl:gap-20">
+          <Reveal className="relative z-10 mx-auto w-full max-w-md lg:mx-0 lg:max-w-none">
             <div className="relative">
               <div className="pointer-events-none absolute -inset-3 border border-line sm:-inset-4" />
               <div className="pointer-events-none absolute top-0 left-0 h-9 w-9 border-t border-l border-white/40 sm:h-11 sm:w-11" />
@@ -107,7 +107,7 @@ export function Founder() {
             </div>
           </Reveal>
 
-          <div className="min-w-0 lg:pt-16 xl:pt-20">
+          <div className="min-w-0">
             <Reveal delay={0.1}>
               <p className="max-w-2xl text-lg leading-relaxed text-fg/90 sm:text-xl">
                 Basma is a tech entrepreneur and software engineer with a natural curiosity for
