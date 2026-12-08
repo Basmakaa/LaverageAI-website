@@ -6,17 +6,17 @@ const nextConfig: NextConfig = {
     qualities: [75, 90, 95, 100],
   },
   async headers() {
-    return [
+    const privatePageHeaders = [
       {
-        source: "/pricing",
-        headers: [
-          {
-            key: "X-Robots-Tag",
-            value: "noindex, nofollow, noarchive, nosnippet, noimageindex",
-          },
-          { key: "Cache-Control", value: "private, no-store" },
-        ],
+        key: "X-Robots-Tag",
+        value: "noindex, nofollow, noarchive, nosnippet, noimageindex",
       },
+      { key: "Cache-Control", value: "private, no-store" },
+    ];
+
+    return [
+      { source: "/pricing", headers: privatePageHeaders },
+      { source: "/corporate", headers: privatePageHeaders },
     ];
   },
 };
