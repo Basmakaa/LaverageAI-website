@@ -8,7 +8,7 @@ export const business = {
 };
 
 export const hero = {
-  eyebrow: "For business owners",
+  eyebrow: "For small business owners",
   title: "AI, set up around the way you already work",
   text: "I learn how you run your business and which software you use. Then I connect your tools, switch on the right skills, and train you to use them. Fixed prices, no jargon.",
 };
