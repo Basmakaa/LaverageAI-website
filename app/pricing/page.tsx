@@ -93,17 +93,19 @@ export default function PricingPage() {
           <p className="mt-6 text-lg leading-relaxed text-muted">{hero.text}</p>
         </section>
 
-        <section className="mx-auto mt-12 max-w-3xl" aria-label="What this setup is not">
-          <ul className="space-y-6">
+        <section className="mt-14 sm:mt-16" aria-label="What this setup is not">
+          <ul className="grid gap-10 border-y border-line py-10 sm:gap-8 lg:grid-cols-3 lg:gap-0 lg:divide-x lg:divide-line lg:py-12">
             {contrasts.map((item) => (
-              <li key={item.against} className="grid gap-2 sm:gap-1.5">
-                <div className="flex items-start gap-2.5 text-sm leading-relaxed sm:text-base">
+              <li key={item.against} className="flex flex-col gap-4 lg:px-8 first:lg:pl-0 last:lg:pr-0">
+                <div className="flex items-start gap-3">
                   <Cross />
-                  <span className="font-medium text-fg/90">{item.against}</span>
+                  <p className="text-base leading-snug font-medium tracking-[-0.02em] text-fg">
+                    {item.against}
+                  </p>
                 </div>
-                <div className="flex items-start gap-2.5 pl-0 text-sm leading-relaxed text-muted sm:pl-7 sm:text-base">
+                <div className="flex items-start gap-3">
                   <Check className="text-emerald-400" />
-                  <span>{item.instead}</span>
+                  <p className="text-sm leading-relaxed text-muted sm:text-[0.95rem]">{item.instead}</p>
                 </div>
               </li>
             ))}
