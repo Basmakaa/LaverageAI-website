@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 
 import { site } from "@/lib/site";
 
-import { contact, hero, packages, security, steps, tuneUp } from "./content";
+import { contact, contrasts, hero, packages, security, steps, tuneUp } from "./content";
 
 export const metadata: Metadata = {
   title: { absolute: "Pricing" },
@@ -40,11 +40,11 @@ export const viewport: Viewport = {
   colorScheme: "dark",
 };
 
-function Check({ light = false }: { light?: boolean }) {
+function Check({ light = false, className = "" }: { light?: boolean; className?: string }) {
   return (
     <svg
       viewBox="0 0 18 18"
-      className={`mt-0.5 size-[18px] shrink-0 ${light ? "text-fg" : "text-ink"}`}
+      className={`mt-0.5 size-[18px] shrink-0 ${className || (light ? "text-fg" : "text-ink")}`}
       aria-hidden="true"
       focusable="false"
     >
@@ -55,6 +55,25 @@ function Check({ light = false }: { light?: boolean }) {
         strokeWidth="2.5"
         strokeLinecap="round"
         strokeLinejoin="round"
+      />
+    </svg>
+  );
+}
+
+function Cross() {
+  return (
+    <svg
+      viewBox="0 0 18 18"
+      className="mt-0.5 size-[18px] shrink-0 text-red-500"
+      aria-hidden="true"
+      focusable="false"
+    >
+      <path
+        d="M4.5 4.5 13.5 13.5M13.5 4.5 4.5 13.5"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="2.5"
+        strokeLinecap="round"
       />
     </svg>
   );
@@ -72,6 +91,23 @@ export default function PricingPage() {
             {hero.title}
           </h1>
           <p className="mt-6 text-lg leading-relaxed text-muted">{hero.text}</p>
+        </section>
+
+        <section className="mx-auto mt-12 max-w-3xl" aria-label="What this setup is not">
+          <ul className="space-y-6">
+            {contrasts.map((item) => (
+              <li key={item.against} className="grid gap-2 sm:gap-1.5">
+                <div className="flex items-start gap-2.5 text-sm leading-relaxed sm:text-base">
+                  <Cross />
+                  <span className="font-medium text-fg/90">{item.against}</span>
+                </div>
+                <div className="flex items-start gap-2.5 pl-0 text-sm leading-relaxed text-muted sm:pl-7 sm:text-base">
+                  <Check className="text-emerald-400" />
+                  <span>{item.instead}</span>
+                </div>
+              </li>
+            ))}
+          </ul>
         </section>
 
         <section className="mt-16" aria-label="Packages">

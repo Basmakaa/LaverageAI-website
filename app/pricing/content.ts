@@ -13,6 +13,24 @@ export const hero = {
   text: "I learn how you run your business and which software you use. Then I connect your tools, switch on the right skills, and train you to use them. Fixed prices, no jargon.",
 };
 
+export const contrasts = [
+  {
+    against: "No generic workflow templates",
+    instead:
+      "Every setup is tailored to your use cases and the tools you already run day to day.",
+  },
+  {
+    against: "No handing over your accounts or customer data",
+    instead:
+      "You keep the keys. I never ask for passwords, and every workflow gets a practical PIPEDA privacy check.",
+  },
+  {
+    against: "No coding or technical background required",
+    instead:
+      "Everything is set up and explained in plain English, so you can run and adjust it yourself.",
+  },
+] as const;
+
 export const packages = [
   {
     id: "audit",
