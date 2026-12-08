@@ -93,23 +93,29 @@ export default function PricingPage() {
           <p className="mt-6 text-lg leading-relaxed text-muted">{hero.text}</p>
         </section>
 
-        <section className="mt-14 sm:mt-16" aria-label="What this setup is not">
-          <ul className="grid gap-10 border-y border-line py-10 sm:gap-8 lg:grid-cols-3 lg:gap-0 lg:divide-x lg:divide-line lg:py-12">
-            {contrasts.map((item) => (
-              <li key={item.against} className="flex flex-col gap-4 lg:px-8 first:lg:pl-0 last:lg:pr-0">
-                <div className="flex items-start gap-3">
-                  <Cross />
-                  <p className="text-base leading-snug font-medium tracking-[-0.02em] text-fg">
-                    {item.against}
-                  </p>
-                </div>
-                <div className="flex items-start gap-3">
-                  <Check className="text-emerald-400" />
-                  <p className="text-sm leading-relaxed text-muted sm:text-[0.95rem]">{item.instead}</p>
-                </div>
-              </li>
-            ))}
-          </ul>
+        <section className="mx-auto mt-12 max-w-3xl sm:mt-14" aria-label="What this setup is not">
+          <table className="w-full border-collapse text-left">
+            <tbody>
+              {contrasts.map((item) => (
+                <tr key={item.against} className="border-t border-line first:border-t-0">
+                  <td className="w-1/2 py-5 pr-4 align-top sm:py-6 sm:pr-8">
+                    <div className="flex items-start gap-3">
+                      <Cross />
+                      <p className="text-sm leading-relaxed font-medium tracking-[-0.02em] text-fg sm:text-base">
+                        {item.against}
+                      </p>
+                    </div>
+                  </td>
+                  <td className="w-1/2 border-l border-line py-5 pl-4 align-top sm:py-6 sm:pl-8">
+                    <div className="flex items-start gap-3">
+                      <Check className="text-emerald-400" />
+                      <p className="text-sm leading-relaxed text-muted sm:text-base">{item.instead}</p>
+                    </div>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
         </section>
 
         <section className="mt-16" aria-label="Packages">
