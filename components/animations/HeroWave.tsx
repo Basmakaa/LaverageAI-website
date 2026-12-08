@@ -1,7 +1,7 @@
 "use client";
 
 import { motion, useReducedMotion } from "framer-motion";
-import { useId, useLayoutEffect, useState } from "react";
+import { useEffect, useId, useState, useSyncExternalStore } from "react";
 
 /**
  * Cubic Hermite sampling of a sine. Control points follow the derivative so
@@ -21,18 +21,26 @@ const VIEWBOX_WIDTH = 1600;
 export const WAVE_DURATION = 26;
 const ease = "linear" as const;
 
-function useIsMobile() {
-  const [mobile, setMobile] = useState(false);
+function subscribeDesktop(onStoreChange: () => void) {
+  const query = window.matchMedia("(min-width: 768px)");
+  query.addEventListener("change", onStoreChange);
+  return () => query.removeEventListener("change", onStoreChange);
+}
 
-  useLayoutEffect(() => {
-    const query = window.matchMedia("(max-width: 767px)");
-    const sync = () => setMobile(query.matches);
-    sync();
-    query.addEventListener("change", sync);
-    return () => query.removeEventListener("change", sync);
+function getDesktopSnapshot() {
+  return window.matchMedia("(min-width: 768px)").matches;
+}
+
+/** Desktop only after mount — avoids painting the heavy morphing SVG on phones. */
+function useIsDesktop() {
+  const [mounted, setMounted] = useState(false);
+  const isDesktop = useSyncExternalStore(subscribeDesktop, getDesktopSnapshot, () => false);
+
+  useEffect(() => {
+    setMounted(true);
   }, []);
 
-  return mobile;
+  return mounted && isDesktop;
 }
 
 function yAt(x: number, phase: number) {
@@ -73,13 +81,20 @@ const REFLECTIONS = Array.from({ length: KEYFRAMES + 1 }, (_, i) =>
 
 export function HeroWave() {
   const reduceMotion = useReducedMotion();
-  const isMobile = useIsMobile();
+  const isDesktop = useIsDesktop();
 
-  if (isMobile) {
-    return <HeroWaveMobile reduceMotion={!!reduceMotion} />;
-  }
-
-  return <HeroWaveDesktop reduceMotion={!!reduceMotion} />;
+  return (
+    <>
+      <div className="absolute inset-0 md:hidden">
+        <HeroWaveMobile reduceMotion={!!reduceMotion} />
+      </div>
+      {isDesktop ? (
+        <div className="absolute inset-0 hidden md:block">
+          <HeroWaveDesktop reduceMotion={!!reduceMotion} />
+        </div>
+      ) : null}
+    </>
+  );
 }
 
 function HeroWaveDesktop({ reduceMotion }: { reduceMotion: boolean }) {
@@ -260,15 +275,19 @@ function WavePair({
 }
 
 /**
- * Same wave, glow, and 26s cycle as desktop. A phase shift of this sine is a
- * horizontal slide, so we paint the strokes once and move them on the GPU.
+ * Same wave look as desktop, but painted once and slid on the GPU.
+ * Filters stay lighter so first paint on phones stays responsive.
  */
 function HeroWaveMobile({ reduceMotion }: { reduceMotion: boolean }) {
   const id = useId();
 
   return (
     <div aria-hidden="true" className="hero-wave-mobile pointer-events-none absolute inset-0 overflow-hidden">
-      <div className={reduceMotion ? "hero-wave-mobile-track" : "hero-wave-mobile-track hero-wave-mobile-track-move"}>
+      <div
+        className={
+          reduceMotion ? "hero-wave-mobile-track" : "hero-wave-mobile-track hero-wave-mobile-track-move"
+        }
+      >
         <MobileTile id={`${id}-a`} />
         <MobileTile id={`${id}-b`} />
       </div>
@@ -284,8 +303,6 @@ function MobileTile({ id }: { id: string }) {
   const glow = `${id}-glow`;
   const bend = `${id}-bend`;
   const core = `${id}-core`;
-  const reflectionGlow = `${id}-ref-glow`;
-  const reflectionCore = `${id}-ref-core`;
   const line = LINES[0];
   const reflection = REFLECTIONS[0];
 
@@ -318,20 +335,14 @@ function MobileTile({ id }: { id: string }) {
         <mask id={reflectionMask}>
           <rect width="1600" height="900" fill={`url(#${fadeDown})`} />
         </mask>
-        <filter id={glow} x="-16%" y="-120%" width="132%" height="340%">
-          <feGaussianBlur stdDeviation="42" />
-        </filter>
-        <filter id={bend} x="-10%" y="-70%" width="120%" height="240%">
-          <feGaussianBlur stdDeviation="14" />
-        </filter>
-        <filter id={core} x="-6%" y="-40%" width="112%" height="180%">
-          <feGaussianBlur stdDeviation="4" />
-        </filter>
-        <filter id={reflectionGlow} x="-18%" y="-140%" width="136%" height="380%">
-          <feGaussianBlur stdDeviation="56" />
-        </filter>
-        <filter id={reflectionCore} x="-10%" y="-80%" width="120%" height="260%">
+        <filter id={glow} x="-12%" y="-80%" width="124%" height="260%" colorInterpolationFilters="sRGB">
           <feGaussianBlur stdDeviation="16" />
+        </filter>
+        <filter id={bend} x="-8%" y="-50%" width="116%" height="200%" colorInterpolationFilters="sRGB">
+          <feGaussianBlur stdDeviation="7" />
+        </filter>
+        <filter id={core} x="-4%" y="-30%" width="108%" height="160%" colorInterpolationFilters="sRGB">
+          <feGaussianBlur stdDeviation="2" />
         </filter>
       </defs>
 
@@ -341,27 +352,27 @@ function MobileTile({ id }: { id: string }) {
             d={line}
             fill="none"
             stroke="#ffffff"
-            strokeWidth={56}
+            strokeWidth={40}
             strokeLinecap="round"
             strokeLinejoin="round"
-            strokeOpacity={0.16}
+            strokeOpacity={0.18}
             filter={`url(#${glow})`}
           />
           <path
             d={line}
             fill="none"
             stroke="#ffffff"
-            strokeWidth={22}
+            strokeWidth={16}
             strokeLinecap="round"
             strokeLinejoin="round"
-            strokeOpacity={0.38}
+            strokeOpacity={0.4}
             filter={`url(#${bend})`}
           />
           <path
             d={line}
             fill="none"
             stroke="#ffffff"
-            strokeWidth={11}
+            strokeWidth={9}
             strokeLinecap="round"
             strokeLinejoin="round"
             strokeOpacity={0.95}
@@ -373,21 +384,19 @@ function MobileTile({ id }: { id: string }) {
             d={reflection}
             fill="none"
             stroke="#ffffff"
-            strokeWidth={48}
+            strokeWidth={28}
             strokeLinecap="round"
             strokeLinejoin="round"
-            strokeOpacity={0.14}
-            filter={`url(#${reflectionGlow})`}
+            strokeOpacity={0.12}
           />
           <path
             d={reflection}
             fill="none"
             stroke="#ffffff"
-            strokeWidth={8}
+            strokeWidth={6}
             strokeLinecap="round"
             strokeLinejoin="round"
-            strokeOpacity={0.34}
-            filter={`url(#${reflectionCore})`}
+            strokeOpacity={0.28}
           />
         </g>
       </g>
