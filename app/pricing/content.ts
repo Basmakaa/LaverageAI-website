@@ -36,7 +36,7 @@ export const packages = [
     id: "audit",
     label: "Package 1",
     title: "Workflow Audit",
-    price: "$200",
+    price: "$250",
     cadence: "one time",
     summary: "Find out exactly where AI will save you time before you spend more.",
     items: [
