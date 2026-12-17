@@ -1,9 +1,9 @@
 import { NextResponse } from "next/server";
 
-import { SOLSTICE_COOKIE, SOLSTICE_MAX_AGE, solsticeToken } from "@/lib/solstice-access";
+import { SOLSTICE_COOKIE, SOLSTICE_MAX_AGE, solsticePassword, solsticeToken } from "@/lib/solstice-access";
 
 export async function POST(request: Request) {
-  const password = process.env.SOLSTICE_PASSWORD;
+  const password = solsticePassword();
   const form = await request.formData().catch(() => null);
   const attempt = String(form?.get("password") ?? "");
 
