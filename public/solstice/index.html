@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI audit for Solstice Pilates</title>
+<meta name="claude:search" content="An AI audit for a small Pilates studio. It opens with where the work starts: AI fluency, a full organised setup from scratch, then the top three agents for events, win-back and documentation. Then the findings, an interactive map with the owner at the centre and ten bubbles for the parts of the business, what the full setup includes, the next steps across two sessions, and a shortlist to copy. Also called an automation audit or process map.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f6f3ee,#172024);--ink:light-dark(#2e2e2e,#f1ede6);--soft:light-dark(#5e5a54,#bdb7ad);
+--card:light-dark(#ffffff,#212b30);--line:light-dark(#e5ddd0,#34434b);--sun:light-dark(#2f7a93,#6cb9d1);--tf:#2f7a93;
+--plum:light-dark(#2f7a93,#1d5163);--pink:#f6f3ee;--acc:#e3ad2a;--goldl:#f7d98a;--char:#2e2e2e;
+--hf:"Playfair Display",Georgia,"Times New Roman",serif;--sf:"Instrument Sans","Helvetica Neue",Arial,system-ui,sans-serif;
+--q:light-dark(#f8e7b6,#5a4716);--m:light-dark(#ebe4d7,#3d3a33);--b:light-dark(#dccdb4,#4d4433);--w:light-dark(#d6e9ef,#1f4350)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--sf);overflow-x:clip}
+h1,h2,h3{line-height:1.12;margin:0}
+h1,h2,.grp,.ph3 h3,.ok h3,.qs h3,.sl h3{font-family:var(--hf);font-weight:700}
+h2{font-size:clamp(26px,3.4vw,38px);margin-bottom:10px}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.band{padding-block:clamp(28px,4vw,60px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.lede{margin:0 0 24px;max-width:66ch;font-size:17px;color:var(--soft)}
+header{background:var(--plum);color:var(--pink)}
+header .top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;font-size:15px;opacity:.85;margin-bottom:22px}
+header .wrap>div.g{display:grid;grid-template-columns:minmax(0,1fr);max-width:860px}
+h1{font-size:clamp(34px,5.2vw,54px);font-weight:700;margin:0 0 14px}
+h1 .hl{color:var(--goldl)}
+header p{margin:0;max-width:62ch;font-size:18px}
+.figs{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;margin:0;padding:0;list-style:none}
+.figs li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:center;background:rgba(255,255,255,.08);border:1.5px solid rgba(247,217,138,.4);border-radius:16px;padding:12px 16px}
+.figs i{font-style:normal;width:44px;height:44px;border-radius:50%;background:var(--acc);color:var(--char);display:grid;place-items:center;font-weight:700;font-family:var(--hf);font-size:20px}
+.figs b{display:block;font-family:var(--hf);font-size:21px;line-height:1.2;font-weight:700;color:var(--goldl)}
+.figs span{display:block;font-size:15px;opacity:.9;margin-top:2px;line-height:1.3}
+.hdl{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--goldl);margin:0 0 10px}
+.inc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.inc>div{background:var(--card);border-radius:20px;padding:20px 22px;box-shadow:0 10px 30px rgba(46,46,46,.08);border-top:5px solid var(--tf)}
+.inc>div.flu{border-top-color:var(--acc)}
+.inc h3{font-family:var(--hf);font-size:21px;margin-bottom:8px}
+.inc p{margin:0 0 8px;color:var(--soft)}.inc ul{margin:0;padding-left:18px;color:var(--soft)}.inc li{margin:5px 0}
+.safe{margin:18px 0 0;padding:14px 18px;border-radius:14px;background:var(--w);max-width:none;font-size:16px}
+.prep{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;margin-top:16px}
+.prep>div{background:rgba(255,255,255,.06);border-radius:20px;padding:20px 22px}
+.prep h3{font-family:var(--hf);font-size:21px;margin-bottom:6px;color:var(--goldl)}
+.prep ul{margin:0;padding-left:20px}.prep li{margin:7px 0}
+nav.scroll{display:flex;gap:8px;margin-top:30px;padding-bottom:4px}
+nav a{flex:none;color:var(--pink);text-decoration:none;border:1.5px solid rgba(246,243,238,.35);border-radius:20px;padding:8px 16px;font-size:15px;font-weight:500}
+nav a:hover{background:rgba(246,243,238,.14)}
+.pdfb{flex:none;min-height:44px;border:0;border-radius:20px;padding:8px 18px;font:600 15px var(--sf);background:var(--acc);color:var(--char);cursor:pointer}
+.pdfb[hidden]{display:none}
+.pdfb:focus-visible{outline:3px solid var(--goldl);outline-offset:2px}
+.scroll{overflow-x:auto}
+.find{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(20px,3vw,40px)}
+.fc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.fc div{background:var(--card);border-radius:20px;padding:20px 22px;box-shadow:0 10px 30px rgba(46,46,46,.08)}
+.fc b{display:block;font-size:19px;line-height:1.25;margin-bottom:6px}
+.fc p{margin:0;color:var(--soft)}
+.ok{background:var(--plum);color:var(--pink);border-radius:20px;padding:22px 24px}
+.ok h3{font-size:21px;margin-bottom:10px;color:var(--goldl)}
+.ok ul{margin:0;padding-left:20px}.ok li{margin:6px 0}
+.bar{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin-bottom:26px}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg button{min-height:44px;padding:0 18px;border-radius:22px;border:1.5px solid var(--line);background:var(--card);font-weight:500}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.bar p{margin:0;color:var(--soft);font-size:15px}
+.grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.mapcol{position:sticky;top:16px}
+.map{position:relative;aspect-ratio:1;container-type:inline-size;width:100%;max-width:620px;margin:0 auto 40px}
+.map svg.rays{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.rays line{stroke:var(--line);stroke-width:.35;stroke-linecap:round;transition:stroke .3s,stroke-width .3s}
+.rays line.on{stroke:var(--sun);stroke-width:.9}
+.rays circle{fill:none;stroke:var(--line);stroke-width:.3;stroke-dasharray:1 1.6}
+.core{position:absolute;left:50%;top:50%;width:34cqw;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;
+background:radial-gradient(circle at 34% 28%,#fbe3a0,#ecbc45 48%,#cf9518);display:grid;place-content:center;text-align:center;color:var(--char);
+box-shadow:0 0 0 3cqw rgba(227,173,42,.2),0 0 0 6.5cqw rgba(227,173,42,.09),0 18px 40px rgba(160,110,10,.25);border:0;padding:0}
+.core b{font-family:var(--hf);font-size:clamp(24px,7cqw,44px);line-height:1;font-weight:700}
+.core span{font-size:clamp(13px,2.4cqw,16px);line-height:1.2;margin-top:4px;font-weight:500}
+.node{position:absolute;width:17cqw;transform:translate(-50%,-8.5cqw);display:flex;flex-direction:column;align-items:center;gap:5px;background:none;border:0;padding:0}
+.node i{width:17cqw;aspect-ratio:1;border-radius:50%;background:var(--card);border:2px solid var(--line);display:grid;place-items:center;color:var(--sun);position:relative;
+box-shadow:0 8px 18px rgba(46,46,46,.14);transition:transform .2s,background .2s,color .2s}
+.node i svg{width:44%;height:44%;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.node em{font-style:normal;font-weight:600;font-size:clamp(13px,2.7cqw,16px);white-space:nowrap;line-height:1.1}
+.node .n{position:absolute;top:-6%;right:-10%;min-width:26px;height:26px;border-radius:13px;background:var(--plum);color:var(--pink);font:600 13px/26px var(--sf);padding:0 7px;font-style:normal}
+.node:hover i{transform:scale(1.06)}
+.node[aria-pressed=true] i{background:var(--tf);color:#fff;border-color:var(--tf);transform:scale(1.1)}
+.node[aria-pressed=true] .n{background:var(--acc);color:var(--char)}
+.node:focus-visible{outline:none}.node:focus-visible i{outline:3px solid var(--acc);outline-offset:3px}
+.node.dim{opacity:.45}
+.panel{background:var(--card);border-radius:24px;padding:clamp(18px,3vw,32px);box-shadow:0 14px 40px rgba(46,46,46,.12)}
+.ph{display:flex;gap:14px;align-items:center}
+.ph i{flex:none;width:52px;height:52px;border-radius:50%;background:var(--tf);color:#fff;display:grid;place-items:center}
+.ph i svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ph h2{font-family:var(--hf);font-size:clamp(24px,3vw,32px);margin:0}
+.heard{margin:16px 0 6px;padding:14px 16px;border-radius:16px;background:color-mix(in srgb,var(--acc) 18%,transparent)}
+.heard b{display:block;font-size:15px;margin-bottom:2px}
+.heard p{margin:0}
+.tog{margin:10px 0 4px;min-height:44px;padding:0 16px;border-radius:22px;border:1.5px solid var(--line);background:none;font-weight:500}
+.sub{font-size:18px;margin:22px 0 2px;color:var(--sun)}
+.op{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;padding:16px 0;border-top:1px solid var(--line)}
+.op h3{font-size:17px;font-weight:600}
+.op p{margin:3px 0 9px;color:var(--soft)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:13px;padding:3px 10px;border-radius:12px;border:1px solid var(--line);line-height:1.4}
+.chips .e{border:0;font-weight:600}
+.e.q{background:var(--q)}.e.m{background:var(--m)}.e.b{background:var(--b)}.e.w{background:var(--w)}
+.e.p{background:var(--tf);color:#fff}
+.star{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);background:none;display:grid;place-items:center;align-self:start}
+.star svg{width:22px;height:22px;fill:none;stroke:var(--soft);stroke-width:1.8;stroke-linejoin:round}
+.star[aria-pressed=true]{background:var(--acc);border-color:var(--acc)}
+.star[aria-pressed=true] svg{fill:var(--char);stroke:var(--char)}
+.op.hit{animation:hit 1.6s}
+@keyframes hit{0%,40%{background:color-mix(in srgb,var(--acc) 35%,transparent)}100%{background:none}}
+.grp{font-size:22px;margin:30px 0 4px}
+.empty{color:var(--soft);padding:16px 0;border-top:1px solid var(--line);margin:0}
+.sk{margin-top:18px;background:color-mix(in srgb,var(--sun) 9%,transparent);border-radius:18px;padding:16px 18px}
+.sk h3{font-size:17px;color:var(--sun);margin-bottom:4px}
+.sk div{padding:10px 0;border-top:1px solid var(--line)}.sk div:first-of-type{border-top:0}
+.sk b{font-weight:600;margin-right:8px}
+.sk p{margin:2px 0 0;color:var(--soft);font-size:15px}
+.kind,.need{font-size:13px;padding:2px 9px;border-radius:11px;white-space:nowrap;margin-right:6px;display:inline-block}
+.kind{background:var(--card);border:1px solid var(--line)}
+.need{background:var(--w)}
+.road{background:var(--char);color:var(--pink)}
+.road .lede{color:var(--pink);opacity:.9}
+.ph3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.ph3>div{background:rgba(255,255,255,.06);border:1.5px solid rgba(247,217,138,.35);border-radius:20px;padding:20px 22px}
+.ph3 h3{font-size:23px;margin-bottom:4px;color:var(--goldl)}
+.ph3 small{display:block;font-size:14px;font-weight:600;opacity:.9;margin-bottom:10px}
+.ph3 ol{margin:0;padding-left:20px}.ph3 li{margin:8px 0}
+.two{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(20px,3vw,40px)}
+.steps{list-style:none;margin:0;padding:0;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;padding:16px 0;border-top:1px solid var(--line)}
+.steps li::before{content:counter(s);width:44px;height:44px;border-radius:50%;background:var(--plum);color:var(--pink);display:grid;place-items:center;font-weight:700;font-size:18px}
+.steps b{display:block;font-size:17px}
+.steps p{margin:2px 0 0;color:var(--soft)}
+.steps .who{display:inline-block;margin-top:6px;font-size:13px;padding:2px 10px;border-radius:11px;background:var(--q);color:var(--ink)}
+.qs{background:var(--card);border-radius:20px;padding:22px 24px;box-shadow:0 10px 30px rgba(46,46,46,.08)}
+.qs h3{font-size:20px;margin-bottom:6px}
+.qs ul{margin:0;padding-left:20px}.qs li{margin:8px 0}
+.short{background:var(--plum);color:var(--pink)}
+.short .wrap>p{margin:0 0 18px;opacity:.9;max-width:62ch}
+.acts{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px}
+.acts button{min-height:44px;padding:0 20px;border-radius:22px;border:1.5px solid rgba(246,243,238,.5);background:none;color:var(--pink);font-weight:600}
+.acts button.p{background:var(--acc);border-color:var(--acc);color:var(--char)}
+.acts span{align-self:center;font-size:15px}
+.sl{columns:2 300px;column-gap:40px}
+.sl section{break-inside:avoid;margin-bottom:18px}
+.sl h3{font-size:19px;color:var(--goldl);margin-bottom:6px}
+.sl ul{margin:0;padding-left:20px}.sl li{margin:3px 0}
+.sl .none{opacity:.8;margin:0}
+footer{background:var(--char);color:var(--pink)}
+footer p{margin:0 0 8px;font-size:14px;opacity:.78;max-width:84ch}
+footer .wrap{padding-top:0}
+@media(max-width:1100px){.inc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){.prep,.grid,.find,.two,header .wrap>div.g{grid-template-columns:minmax(0,1fr)}.mapcol{position:static}.map{max-width:520px}.ph3{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.fc,.inc{grid-template-columns:minmax(0,1fr)}@media print{
+@page{margin:12mm}
+:root,:root[data-theme]{color-scheme:light!important}
+*{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{font-size:12pt}
+nav.scroll,.bar,.mapcol,.star,.tog,#shortlist{display:none!important}
+.grid{display:block}
+.panel{box-shadow:none;padding:0}
+.band{padding-block:16px}
+h2,h3,.ph{break-after:avoid}
+.op,.fc>div,.inc>div,.ph3>div,.prep>div,.ok,.figs li,.heard{break-inside:avoid}
+.fc div,.inc>div{box-shadow:none;border:1px solid var(--line)}
+#map-sec{break-before:page}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+  <div class="top"><span>AI audit for Solstice Pilates</span><span>Prepared by LaverageAI, December 2026</span></div>
+  <div class="g">
+    <div>
+      <h1>More <span class="hl">time</span> for the studio <span class="hl">you</span> built.</h1>
+      <p>Your classes, bookings and payments already run well. The time goes into events, keeping the studio organised and following up with clients. We teach you to use AI with confidence, set everything up for you and build the agents that give you those hours back.</p>
+    </div>
+  </div>
+  <nav class="scroll" aria-label="Sections">
+    <a href="#findings">What we found</a><a href="#map-sec">Automation map</a><a href="#setup">Your full setup</a><a href="#next">Next steps</a><a href="#shortlist">Your picks</a><button type="button" id="pdf" class="pdfb" hidden>Download as PDF</button>
+  </nav>
+</div></header>
+
+
+
+
+
+<section class="band" id="findings"><div class="wrap">
+  <h2>What we found</h2>
+  <p class="lede">From our conversation on December 13 about how your week runs, what takes your time and what you would do with five extra hours.</p>
+  <div class="find">
+    <div class="fc">
+      <div><b>Events take the bulk of your time</b><p>Venues, instructors, print, graphics and social media for every event, with no single logistics document or progress tracker.</p></div>
+      <div><b>Client follow-up is not live yet</b><p>Your 24 win-back emails are drafted but not scheduled, and onboarding stops after two emails. New email rules need your developer each time.</p></div>
+      <div><b>You want more confidence with AI</b><p>You would like to know how it all works, how to make the most of your sessions and tokens, what is possible for the studio, and whether Claude or ChatGPT suits you best.</p></div>
+      <div><b>Documentation fell behind</b><p>No handbook, no shared annual calendar and no reminders for instructor certifications like CPR.</p></div>
+    </div>
+    <div class="ok">
+      <h3>Already working well</h3>
+      <ul>
+        <li>Booking, cancellations, class changes and the waitlist are automated on your website.</li>
+        <li>All your data lives in one platform: clients, attendance, revenue, memberships, campaigns and perks.</li>
+        <li>Instructors have their own dashboard for check-ins, hours, milestones and client details.</li>
+        <li>Failed payments show on your dashboard, and Square handles payments and invoicing.</li>
+        <li>QuickBooks was set up well, and your inbox is under control with an FAQ on the website.</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<main class="band" id="map-sec" style="padding-top:0"><div class="wrap">
+  <h2>Your automation map</h2>
+  <p class="lede">You are at the centre, with the ten parts of the studio around you. Tap an area to see what we heard, the opportunities, and the Claude skills and agents that would do the work.</p>
+  <div class="bar">
+    <div class="seg" id="fl" role="group" aria-label="Filter ideas">
+      <button type="button" id="f-all" data-f="all" aria-pressed="true">All ideas</button>
+      <button type="button" id="f-p" data-f="p" aria-pressed="false">Recommended first</button>
+      <button type="button" id="f-q" data-f="q" aria-pressed="false">Quick wins</button>
+      <button type="button" id="f-w" data-f="w" aria-pressed="false">Needs website connection</button>
+    </div>
+    <p>Quick win: a day or less to set up. Medium: about a week. Bigger build: a few weeks.</p>
+  </div>
+  <div class="grid">
+    <div class="mapcol">
+      <div class="map" id="map">
+        <svg class="rays" viewBox="0 0 100 100" aria-hidden="true" id="rays"></svg>
+        <button type="button" class="core" id="core" aria-label="Show every area"><b>Zilal</b><span>Founder,<br>Solstice Pilates</span></button>
+      </div>
+    </div>
+    <div class="panel" id="panel" aria-live="polite"></div>
+  </div>
+</div></main>
+
+
+
+
+
+<section class="band" id="setup"><div class="wrap">
+  <h2>Your full setup</h2>
+  <p class="lede">We do the whole setup with you, organised from the start, not a list of ideas to try on your own. Everything is built around how Solstice already works, and it stays yours.</p>
+  <div class="inc">
+    <div class="flu"><h3>1. AI fluency</h3><p>Hands-on time so you become more confident using AI and can run everything without us.</p><ul><li>The basics, explained simply</li><li>How to brief Claude and get your voice</li><li>Reviewing and approving its drafts</li><li>Any question you have, answered</li></ul></div>
+    <div><h3>2. Set up from scratch</h3><p>Everything organised, so each part of the studio has its place.</p><ul><li>Organised documentation and files</li><li>A separate workspace for each goal, like events or win-back</li><li>Every skill ready and set up for you</li><li>Your tools connected</li></ul></div>
+    <div><h3>3. Your top 3 agents</h3><p>Built and tested on your real work, starting with what takes the most time.</p><ul><li>Event planner: turns a brief into the plan, tracker and marketing pack</li><li>Win-back writer: your 24 emails, live and personal</li><li>Organisation and documentation: handbook, shared calendar and checklists</li></ul></div>
+    <div><h3>4. After a week of use</h3><p>A second session to fill the gaps once you have used it for real.</p><ul><li>What is missing or needs adjusting</li><li>Any new agents or workflows you need</li><li>What to build next</li></ul></div>
+  </div>
+</div></section>
+
+<section class="band road" id="next"><div class="wrap">
+  <h2>Next steps</h2>
+  <p class="lede">Two sessions: one full day to set everything up, then a check-in once you have used it for a week.</p>
+  <div class="ph3">
+    <div><h3>Session 1</h3><small>Sunday, December 20</small><ol>
+      <li>AI fluency: the basics and all your questions.</li>
+      <li>Everything set up from scratch and organised.</li>
+      <li>All your skills ready and your tools connected.</li>
+      <li>Your event planning, win-back and documentation agents built.</li></ol></div>
+    <div><h3>Your week</h3><small>Use it on real work</small><ol>
+      <li>Plan a January event with the event planner.</li>
+      <li>Review and approve the win-back emails.</li>
+      <li>Start the handbook and the shared calendar.</li>
+      <li>Note anything that feels slow or missing.</li></ol></div>
+    <div><h3>Session 2</h3><small>About a week later</small><ol>
+      <li>Go over what is working and what is missing.</li>
+      <li>Adjust the agents to how you use them.</li>
+      <li>Add any other agents or workflows you need.</li>
+      <li>Plan what comes once your website is connected.</li></ol></div>
+  </div>
+  <div class="prep">
+    <div><h3>Helpful to have ready for Sunday</h3><ul>
+      <li>A list of your upcoming events.</li>
+      <li>Sheets, Google Docs or tracking sheets you have used for past events.</li>
+      <li>Any documentation or processes you want organised.</li>
+      <li>To-do lists or notes you keep for running the studio.</li>
+      <li>Your 24 win-back email drafts.</li></ul></div>
+  </div>
+</div></section>
+
+<section class="band short" id="shortlist"><div class="wrap">
+  <h2>Your picks</h2>
+  <p>Tap the star on any idea in the map and it lands here, grouped by area. Copy the list and send it back to us to plan the build. Stars stay saved in this browser.</p>
+  <div class="acts">
+    <button type="button" class="p" id="copy">Copy my picks</button>
+    <button type="button" id="clear">Clear all</button>
+    <span id="msg" role="status"></span>
+  </div>
+  <div class="sl" id="sl"></div>
+</div></section>
+
+
+
+<script>
+{
+const I={
+da:'<ellipse cx="12" cy="5.5" rx="7.5" ry="2.8"/><path d="M4.5 5.5v6.5c0 1.5 3.4 2.8 7.5 2.8s7.5-1.3 7.5-2.8V5.5"/><path d="M4.5 12v6.5c0 1.5 3.4 2.8 7.5 2.8s7.5-1.3 7.5-2.8V12"/>',
+ev:'<path d="M5.5 21V4"/><path d="M5.5 4.5h12l-2.5 4 2.5 4h-12"/>',
+me:'<path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z"/>',
+sa:'<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><path d="M19 8v6M16 11h6"/>',
+mk:'<path d="M3 10v4h3l6 4V6L6 10z"/><path d="M15.5 9a4 4 0 0 1 0 6"/><path d="M18.5 6.5a7.5 7.5 0 0 1 0 11"/>',
+bk:'<rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/><path d="M8 14h3"/>',
+te:'<circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M2.5 20c0-3.2 2.5-5.5 5.5-5.5s5.5 2.3 5.5 5.5M15 14.6c3 0 6 1.6 6 4.4"/>',
+ad:'<path d="M9 4h6v3H9z"/><path d="M7 5.5H5.5V21h13V5.5H17"/><path d="M8.5 12l1.8 1.8L14 10M8.5 17h7"/>',
+fi:'<path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 11.5h6M9 15h3.5"/>',
+cl:'<path d="M4 5h16v11H10l-5 4v-4H4z"/><path d="M8 9.5h8M8 12.5h5"/>'};
+/* item: [title, line, effort q|m|b, tools, flags: p=recommended, w=needs website connection] */
+/* who: [kind s=Claude skill|a=custom agent|g=Claude page, name, line, needs] */
+const A=[
+{id:'events',k:'ev',s:'Events',name:'Events and partnerships',heard:'Events take the bulk of your time: venues, instructor coordination, print, graphics and social for 3 to 4 events a month. There is no standard logistics document or tracker. Partnerships keep growing: 12 Days of Christmas with 12 brands, shared spaces, walking and fitness clubs, member perks and corporate memberships.',items:[
+['Event brief to full plan','A short brief becomes a logistics document, timeline, task list, instructor needs and supplies list.','m',['Claude','Google Drive'],'p'],
+['One standard event template','Every event uses the same logistics document, so any event can be rerun from its files.','q',['Google Docs'],'p'],
+['Live event tracker','A dashboard per event showing RSVPs, who has replied, what is done and what is left.','m',['Claude page','Google Sheets'],'p'],
+['Event marketing pack','From the same brief: graphics, social posts, website copy, newsletter section and print files in your brand.','m',['Claude','Canva'],'p'],
+['Reply chasers','Venues, partners and instructors who have not replied get a drafted nudge and you get a reminder.','q',['Claude','Calendar'],''],
+['Instructor scheduling for events','Event shifts go out to instructors in one request, with their answers collected in one place.','m',['Forms','Google Sheets'],''],
+['January event kits','The moms\' group, the partner wellness day and the 4-session wellness program each get a ready kit.','q',['Claude'],'p'],
+['Multi-session program flow','Reminders, prep notes and follow-up for each session of a program, plus an offer at the end.','m',['Website platform','Email'],'w'],
+['Event archive','After each event, the recap, numbers, photos and lessons are filed so it is easy to repeat.','q',['Google Drive','Claude'],'p'],
+['Partner campaign kit','A reusable kit for multi-brand campaigns like 12 Days of Christmas: outreach, item tracking and daily posts.','m',['Claude','Canva','Google Sheets'],''],
+['Corporate membership package','A proposal, price sheet and welcome emails for workplaces joining as members.','q',['Claude'],''],
+['Member perks tracker','Each perk partner, their offer, renewal date and how often members use it, in one sheet.','q',['Google Sheets'],'']],
+who:[['a','Event planner agent','Turns an event brief into the plan, task list, timeline and marketing pack, ready for you to review.',''],['g','Live event tracker','A shareable Claude page that shows each event\'s progress and RSVPs.',''],['s','canva-creator','Turns an approved content brief into Canva posts, captions and a posting schedule.',''],['s','outreach-composer','Drafts venue, partner and brand outreach in your voice, with follow-ups.',''],['s','proposal-builder','Turns notes from a call into a proposal, such as a corporate membership offer.',''],['s','contract-review','Reads venue and partner agreements and flags terms worth a second look.','']]},
+{id:'admin',k:'ad',s:'Organise',name:'Organisation and documentation',heard:'Documentation fell behind from the start, and a full handbook could run 80 to 100 pages. You want one annual calendar the whole team can see. Event files sit across Google Drive and Microsoft.',items:[
+['Handbook, one section at a time','A short interview per topic and Claude writes the section: studio, equipment, policies, instructors, events.','m',['Claude','Google Docs'],'p'],
+['Shared annual calendar','Classes, events, programs, campaigns and holidays on one calendar the team can see.','q',['Google Calendar'],'p'],
+['One home for files','One folder structure, in Drive or Microsoft, for events, brand, finance and team.','q',['Google Drive'],'p'],
+['Monday planning brief','A short summary each Monday of classes, events, open tasks and replies you are waiting on.','m',['Claude'],''],
+['Voice notes to tasks','Ideas you speak between classes become a sorted to-do list.','q',['Claude'],''],
+['Studio checklists','Opening, closing, cleaning and setup checklists written once and reused.','q',['Claude'],'p'],
+['Renewal reminders','Insurance, lease, software and equipment service dates tracked with reminders.','q',['Calendar','Google Sheets'],'']],
+who:[['a','Handbook writer agent','Interviews you topic by topic and turns your answers into handbook sections.',''],['s','build-agent','Turns any task you repeat by hand into a named routine you can rerun.',''],['s','monday-brief','Pulls your week into one Monday morning read.','Connected apps'],['s','contract-review','Reads leases and agreements and flags terms worth a second look.','']]},
+{id:'winback',k:'me',s:'Win-back',name:'Win-back and retention',heard:'You have 24 win-back emails drafted but not yet scheduled. Today the only live emails are class booked, cancelled, rescheduled and waitlist, plus one 30-day rule. Adding a new rule means asking your developer each time. You want these messages to feel personal, not automatic.',items:[
+['Launch the 24 win-back emails','Review the drafts, fill the gaps, set the rule for each, and hand the specs over in one batch.','q',['Claude','Website platform'],'p'],
+['Flexible rule screen','A simple screen to set conditions like days since last visit or membership type, and paste the copy yourself.','m',['Website platform'],'p'],
+['Define your lapsed groups','Students away for the school year, regulars who slowed down and intro clients who never came back each get their own path.','q',['Claude'],'p'],
+['Back-for-the-holidays campaign','Clients who leave for school get a welcome-back offer timed to when they come home.','q',['Email','Website platform'],''],
+['Personal notes at scale','Claude drafts a personal note for each lapsed client using their history, and you check and send.','m',['Claude'],'w'],
+['Early warning list','A monthly list of members whose attendance is dropping, before they cancel.','m',['Claude','Website platform'],'w'],
+['Milestone celebrations','The 10th, 25th and 50th class get a personal email or a shout-out, building on what already exists.','q',['Website platform','Canva'],''],
+['Failed payment follow-up','Failed payments on your dashboard get a polite reminder drafted for each client.','q',['Square','Claude'],''],
+['30-day challenge','A studio challenge with short daily emails and a tracker of who completes it.','m',['Email'],'']],
+who:[['s','reactivate','Finds clients who have quietly stopped booking and drafts a win-back message for each.','Website connection'],['a','Win-back writer agent','Writes and updates win-back emails in your voice whenever an offer changes.',''],['s','brand-style','Keeps every email in your tone of voice once your brand guide exists.','']]},
+{id:'clients',k:'sa',s:'New clients',name:'New clients and onboarding',heard:'Clients sign up online and often arrive without talking to you first. Onboarding is two emails: account creation and first-class instructions. The intro offer of 2 classes for $50 is moving to a 2-week trial. Growth comes from local networking, free class cards, giveaways and fundraisers; printed flyers did not work well.',items:[
+['Trial to membership path','During the new 2-week trial, a short series and a personal check-in invite each client to the right membership.','m',['Website platform','Claude'],''],
+['First-class follow-up','The day after a first class, a warm note asks how it went and what to book next.','q',['Website platform','Email'],''],
+['Welcome series','What to expect, meet the instructors, studio etiquette and how memberships work, over the first weeks.','m',['Website platform','Claude'],''],
+['Morning inquiry sort','Contact forms, birthday parties and corporate requests are sorted each morning with replies drafted.','q',['Claude','Email'],''],
+['Party and private class quotes','A ready quote template and reply for birthday parties and private groups.','q',['Claude'],''],
+['Class card tracking','Free class cards given to local businesses get a code, so you see which ones bring people in.','q',['Website platform','Google Sheets'],''],
+['Giveaway and fundraiser results','Track which giveaways and gala prizes turned into new clients.','q',['Google Sheets'],''],
+['Corporate prospect list','A list of local employers that fit corporate memberships, with outreach drafted.','m',['Claude'],''],
+['Referral rewards','Members share a link and rewards are applied when friends join.','m',['Website platform'],'w']],
+who:[['s','speed-to-lead','Watches forms and the inbox so no inquiry goes unanswered, with replies drafted.',''],['s','lead-finder','Builds a list of local prospects, such as employers for corporate memberships.',''],['s','outreach-composer','Writes follow-ups that sound like you, from your own sent mail.',''],['s','crm-autopilot','Keeps client records current from email and calendar.','Website connection']]},
+{id:'marketing',k:'mk',s:'Marketing',name:'Marketing and brand',heard:'You run social media and marketing yourself. Your brand one-pager covers colours, logos and fonts but not tone of voice. Your emails are already drafted for you, so you only check and send.',items:[
+['Full brand and voice guide','A guided interview builds tone of voice, key messages, do\'s and don\'ts and templates, ready for any future hire.','q',['Claude'],''],
+['Monthly content batch','A month of posts and captions in your voice from a short brief.','q',['Claude','Canva'],''],
+['Brand templates in Canva','Locked templates for events, classes, perks and milestones so every post matches.','q',['Canva'],''],
+['Posts that publish themselves','Posts are queued once and go out on Instagram and Facebook on schedule.','q',['Meta Business Suite'],''],
+['One clip, many posts','A short class video becomes a reel, a story, a quote card and a caption.','m',['Claude','Canva'],''],
+['Yearly campaign calendar','Campaigns for New Year, spring, summer and the holidays planned on the shared calendar.','m',['Claude','Calendar'],''],
+['Search and AI visibility','Your Google listing and website checked so the studio shows up in search and AI answers.','q',['Google Business Profile'],''],
+['What brings sign-ups','A monthly view of which posts, giveaways and offers led to new clients.','m',['Claude'],'w']],
+who:[['s','brand-style','Interviews you and saves your colours, fonts and voice so every page and post matches.',''],['s','social-content-engine','Keeps a rolling posting calendar in your voice, with Canva designs.',''],['s','canva-creator','Builds Canva posts and captions from an approved brief.',''],['s','seo-ai-visibility','Checks how the studio shows up in Google and AI answers and lists fixes.',''],['s','content-strategy','Plans a 30-day content brief from what sells and the season ahead.','Sales data'],['s','growth-pulse','Shows which channels and campaigns are bringing people in.','Website connection']]},
+{id:'classes',k:'bk',s:'Classes',name:'Classes and scheduling',heard:'Booking, cancellations, class changes and the waitlist already run on your website. Your instructors teach at 5 to 6 places, so you spend time watching attendance and moving class times around their availability.',items:[
+['Weekly class report','Fill rate, no-shows and best time slots by class and instructor, every week.','m',['Claude','Website platform'],'w'],
+['Schedule suggestions','Proposed time changes based on attendance and instructor availability, for you to decide.','m',['Claude'],'w'],
+['Availability in one form','Instructors send their availability for the coming month through one short form.','q',['Forms','Google Sheets'],''],
+['Low-booking alerts','Classes with few bookings the day before are flagged so you can promote or merge them.','m',['Website platform'],'w'],
+['Classes on the annual calendar','The class timetable sits on the shared calendar beside events and programs.','q',['Google Calendar'],'']],
+who:[['a','Studio analyst','Builds the weekly class report and answers schedule questions.','Website connection'],['s','monday-brief','A Monday morning briefing with your week and your custom report.','Connected apps']]},
+{id:'team',k:'te',s:'Team',name:'Instructors and team',heard:'Instructors have their own dashboard for check-ins, hours and client details, and they invoice you. CPR and other certifications are nearing a year old with no reminders. Instructors write up the events they run.',items:[
+['Certification tracker','Each instructor\'s certifications with expiry dates and a reminder a month before.','q',['Google Sheets','Calendar'],'p'],
+['Event write-up form','Instructors running an event fill in a short form that goes straight into the event archive.','q',['Forms'],''],
+['Invoice check','Instructor invoices matched against hours on their dashboard before you pay.','m',['Claude','Website platform'],'w'],
+['Instructor guide','The instructor part of the handbook: standards, systems, check-in and invoicing.','m',['Claude','Google Docs'],''],
+['Sub requests','When someone cannot teach, the request goes to the sub list and the first yes takes the class.','m',['SMS','Forms'],''],
+['Hiring kit','Job post, interview guide and offer letter ready for the next instructor.','q',['Claude'],'']],
+who:[['a','Certification reminder routine','Checks the tracker each month and drafts reminders for anything expiring soon.',''],['s','job-post-builder','Builds a job post, interview guide and offer letter template.',''],['s','hiring-screener','Ranks applications against your criteria and drafts a reply to each.',''],['s','payroll-prep','Totals instructor hours so pay is ready for your approval.','']]},
+{id:'money',k:'fi',s:'Money',name:'Finance and payments',heard:'QuickBooks holds your accounting and taxes and takes little time because it was set up well. Payments and invoicing run through Square. Connecting QuickBooks to Claude shows a "no admin access" message even though you are the admin.',items:[
+['Fix the QuickBooks connection','Check the account roles and connection settings so Claude can read your books.','q',['QuickBooks'],''],
+['Monthly money summary','Revenue by classes, memberships and events, with expenses, in one page each month.','m',['Claude','QuickBooks','Square'],''],
+['Square and QuickBooks match','Square payouts matched to the books so nothing is missed.','m',['Square','QuickBooks'],''],
+['Event profit check','Each event\'s revenue against venue, print and instructor costs.','q',['Claude','Google Sheets'],''],
+['Offer and pricing check','How the intro offer, trial and memberships compare on what they earn and who stays.','q',['Claude'],'w'],
+['Sales tax set-aside','Each month shows how much HST was collected and should be put aside.','q',['QuickBooks'],''],
+['Year-end packet','Everything your accountant needs at tax time, gathered in one folder.','m',['Claude','QuickBooks'],'']],
+who:[['s','month-end-prep','Matches the books against Square payouts and flags what does not line up.','QuickBooks and Square'],['s','cash-flow-snapshot','Forecasts cash for the coming weeks from money in and out.','QuickBooks'],['s','close-month','Closes the month and turns the numbers into a short decision page.','QuickBooks'],['s','tax-season-organizer','Gathers the closed books into a tidy packet for your accountant.','QuickBooks'],['s','ap-processor','Reads bills and receipts from email or photos and codes them for the books.','']]},
+{id:'comms',k:'cl',s:'Inbox',name:'Inbox and client care',heard:'Your inbox is under control. Messages are mostly specific requests, like missing a class or trouble booking, and the FAQ on your website handles general questions. Calls and texts come in too.',items:[
+['Morning inbox sort','Each morning, messages are sorted into what needs you, with replies drafted for the rest.','q',['Claude','Email'],''],
+['Request log','Repeat requests are logged so you can spot what to fix on the website or FAQ.','q',['Google Sheets'],''],
+['Birthday notes','The birthdays already on the dashboard get a personal message.','q',['Website platform'],''],
+['Review requests','After a few classes, happy clients get a short ask with a direct link to review.','q',['Website platform','Email'],''],
+['Review replies','A warm, personal reply drafted for every new review.','q',['Claude'],''],
+['Seasonal feedback pulse','A short survey each season, with Claude summing up what clients said.','q',['Forms','Claude'],'']],
+who:[['s','inbox-manager','Sorts the inbox into what needs you, what is drafted and what is handled.',''],['s','review-reputation','Gathers reviews in one place and drafts a reply to each.',''],['s','ticket-deflector','Drafts replies to billing questions using payment details.','Square']]},
+{id:'data',k:'da',s:'Data',name:'Data and connections',heard:'Everything lives in your custom website platform: 957 accounts, attendance history, revenue, memberships, perks, email and SMS. Square, QuickBooks, Canva and Instagram sit beside it. Claude can only use what it can reach.',items:[
+['Request a Claude connection','Ask your developer for an API or connector so Claude can read your studio data and help run automations.','q',['Website platform'],''],
+['Weekly data export as a stopgap','A weekly export of attendance, clients and revenue lets Claude start reporting before the connection exists.','q',['Website platform','Google Sheets'],''],
+['Ask your data in plain words','Questions like "who came 10 times in the fall but not since" get answered without exports.','m',['Claude'],'w'],
+['Studio dashboard','One live page with bookings, fill rate, new clients, lapsed members and revenue.','m',['Claude page'],'w'],
+['Connect Square','Payments, failed charges and invoices become readable by Claude for reports and follow-ups.','q',['Square'],''],
+['Connect Canva','Claude creates designs straight into your Canva account, in your brand.','q',['Canva'],'']],
+who:[['a','Studio analyst','Answers questions about classes, clients and revenue and builds reports on request.','Website connection'],['s','report-builder','Turns a report you describe in plain words into one that repeats on a schedule.',''],['s','business-pulse','A one-page snapshot of cash, sales and bookings across your connected tools.','Connected apps'],['s','build-connector','Works out the best way to connect a tool without an official connector, such as your platform.','']]}
+];
+const E={q:'Quick win',m:'Medium',b:'Bigger build'},K={s:'Claude skill',a:'Custom agent',g:'Claude page'};
+const KEY='solstice-audit-picks';
+let stars;try{stars=new Set(JSON.parse(localStorage.getItem(KEY)||'[]'))}catch(e){stars=new Set()}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify([...stars]))}catch(e){}};
+let f='all',cur='events',every=false,undo=null;
+const $=id=>document.getElementById(id);
+const svgI=k=>'<svg viewBox="0 0 24 24" aria-hidden="true">'+I[k]+'</svg>';
+const starSvg='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.5 6 .7-4.4 4.1 1.2 6L12 16.9 6.6 19.8l1.2-6L3.4 9.7l6-.7z"/></svg>';
+const R=37,pos=A.map((a,i)=>{const t=(i/A.length)*2*Math.PI-Math.PI/2;return[50+R*Math.cos(t),50+R*Math.sin(t)]});
+$('rays').innerHTML='<circle cx="50" cy="50" r="'+R+'"/>'+pos.map((p,i)=>'<line id="l'+i+'" x1="50" y1="50" x2="'+p[0].toFixed(2)+'" y2="'+p[1].toFixed(2)+'"/>').join('');
+$('map').insertAdjacentHTML('beforeend',A.map((a,i)=>'<button type="button" class="node" id="n-'+a.id+'" data-a="'+a.id+'" style="left:'+pos[i][0].toFixed(2)+'%;top:'+pos[i][1].toFixed(2)+'%" aria-label="'+a.name+'"><i>'+svgI(a.k)+'<b class="n"></b></i><em>'+a.s+'</em></button>').join(''));
+const match=x=>f==='all'||(f==='q'?x[2]==='q':x[4].includes(f));
+function card(a,x,j){const id=a.id+'-'+j,on=stars.has(id);
+return '<div class="op" id="o-'+id+'"><div><h3>'+x[0]+'</h3><p>'+x[1]+'</p><div class="chips">'+(x[4].includes('p')?'<span class="e p">Recommended first</span>':'')+'<span class="e '+x[2]+'">'+E[x[2]]+'</span>'+(x[4].includes('w')?'<span class="e w">Needs website connection</span>':'')+x[3].map(t=>'<span>'+t+'</span>').join('')+'</div></div><button type="button" class="star" data-s="'+id+'" aria-pressed="'+on+'" aria-label="'+(on?'Remove from':'Add to')+' your picks: '+x[0]+'">'+starSvg+'</button></div>'}
+const lbl={p:'recommended-first',q:'quick-win',w:'website connection'};
+function list(a){const r=a.items.map((x,j)=>match(x)?card(a,x,j):'').join('');return r||'<p class="empty">No '+lbl[f]+' ideas in this area.</p>'}
+function who(a){return '<div class="sk"><h3>Skills and agents that do the work</h3>'+a.who.map(x=>'<div><b>'+x[1]+'</b><span class="kind">'+K[x[0]]+'</span>'+(x[3]?'<span class="need">Needs '+x[3].charAt(0).toLowerCase()+x[3].slice(1)+'</span>':'')+'<p>'+x[2]+'</p></div>').join('')+'</div>'}
+function draw(){
+A.forEach((a,i)=>{const n=$('n-'+a.id),c=a.items.filter(match).length;n.querySelector('.n').textContent=c;
+const on=!every&&a.id===cur;n.setAttribute('aria-pressed',on);n.classList.toggle('dim',c===0);$('l'+i).classList.toggle('on',on||every)});
+const p=$('panel');
+if(every){p.innerHTML='<div class="ph"><i>'+svgI('ad')+'</i><h2>Every area</h2></div><p class="heard"><b>Overview</b>'+A.reduce((s,a)=>s+a.items.filter(match).length,0)+' ideas across the studio. Tap a bubble to focus on one area.</p>'+A.map(a=>'<h3 class="grp">'+a.name+'</h3>'+list(a)+who(a)).join('')}
+else{const a=A.find(z=>z.id===cur);p.innerHTML='<div class="ph"><i>'+svgI(a.k)+'</i><h2>'+a.name+'</h2></div><div class="heard"><b>What we heard</b><p>'+a.heard+'</p></div><button type="button" class="tog" id="every">Show every area</button><h3 class="sub">Opportunities</h3>'+list(a)+who(a)}
+}
+function short(){const g=A.map(a=>[a,a.items.map((x,j)=>[x,a.id+'-'+j]).filter(z=>stars.has(z[1]))]).filter(z=>z[1].length);
+$('sl').innerHTML=g.length?g.map(([a,xs])=>'<section><h3>'+a.name+'</h3><ul>'+xs.map(z=>'<li>'+z[0][0]+'</li>').join('')+'</ul></section>').join(''):'<p class="none">Nothing starred yet. Tap a star next to any idea in the map to add it.</p>';
+return g}
+function go(id,scroll){every=false;cur=id;draw();if(scroll&&innerWidth<=900)$('panel').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}
+$('map').addEventListener('click',e=>{const n=e.target.closest('.node');if(n)go(n.dataset.a,true);if(e.target.closest('#core')){every=true;draw();if(innerWidth<=900)$('panel').scrollIntoView()}});
+$('fl').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;f=b.dataset.f;for(const x of $('fl').children)x.setAttribute('aria-pressed',x===b);draw()});
+$('panel').addEventListener('click',e=>{if(e.target.closest('#every')){every=true;draw();return}
+const s=e.target.closest('.star');if(!s)return;const id=s.dataset.s;stars.has(id)?stars.delete(id):stars.add(id);save();
+const on=stars.has(id);s.setAttribute('aria-pressed',on);s.setAttribute('aria-label',s.getAttribute('aria-label').replace(/^(Add to|Remove from)/,on?'Remove from':'Add to'));if(undo){undo=null;$('clear').textContent='Clear all'}short()});
+const say=t=>{$('msg').textContent=t};
+let pv=null;
+const toPrint=()=>{if(pv)return;pv={f,every,cur};f='all';every=true;draw()};
+const fromPrint=()=>{if(!pv)return;({f,every,cur}=pv);pv=null;draw()};
+addEventListener('beforeprint',toPrint);addEventListener('afterprint',fromPrint);
+let top=false;try{top=window.top===window.self}catch(e){top=false}
+if(top){$('pdf').hidden=false;$('pdf').addEventListener('click',()=>{toPrint();try{window.print()}catch(e){}})}
+$('copy').addEventListener('click',async()=>{const g=short();if(!g.length){say('Star a few ideas first.');return}
+const t='Solstice Pilates: my picks from the AI audit\n\n'+g.map(([a,xs])=>a.name+'\n'+xs.map(z=>'- '+z[0][0]+': '+z[0][1]+' ('+E[z[0][2]]+')').join('\n')).join('\n\n');
+try{await navigator.clipboard.writeText(t);say('Copied.')}catch(e){say('Copy was blocked here. Select the list and copy it instead.')}});
+$('clear').addEventListener('click',()=>{if(undo){stars=new Set(undo);undo=null;save();$('clear').textContent='Clear all';say('Restored.');short();draw();return}
+if(!stars.size){say('Your picks are already empty.');return}undo=[...stars];stars.clear();save();$('clear').textContent='Undo clear';say('Cleared.');short();draw()});
+draw();short();
+}
+</script>
+</body>
+</html>
