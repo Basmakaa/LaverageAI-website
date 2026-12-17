@@ -19,6 +19,7 @@ const nextConfig: NextConfig = {
       { source: "/corporate", headers: privatePageHeaders },
       { source: "/solstice", headers: privatePageHeaders },
       { source: "/solstice/:path*", headers: privatePageHeaders },
+      { source: "/solstice-access", headers: privatePageHeaders },
     ];
   },
   async rewrites() {
