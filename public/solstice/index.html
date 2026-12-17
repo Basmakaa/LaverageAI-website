@@ -160,19 +160,76 @@ footer p{margin:0 0 8px;font-size:14px;opacity:.78;max-width:84ch}
 footer .wrap{padding-top:0}
 @media(max-width:1100px){.inc{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:900px){.prep,.grid,.find,.two,header .wrap>div.g{grid-template-columns:minmax(0,1fr)}.mapcol{position:static}.map{max-width:520px}.ph3{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:560px){.fc,.inc{grid-template-columns:minmax(0,1fr)}@media print{
-@page{margin:12mm}
-:root,:root[data-theme]{color-scheme:light!important}
-*{-webkit-print-color-adjust:exact;print-color-adjust:exact}
-body{font-size:12pt}
-nav.scroll,.bar,.mapcol,.star,.tog,#shortlist{display:none!important}
+@media(max-width:560px){.fc,.inc{grid-template-columns:minmax(0,1fr)}}
+.po{display:none}
+@page{size:A4;margin:14mm 14mm 16mm}
+@page{@bottom-left{content:"AI audit for Solstice Pilates";font:8.5pt "Instrument Sans",Arial,sans-serif;color:#7a756d}@bottom-right{content:"LaverageAI  \00B7  Page " counter(page);font:8.5pt "Instrument Sans",Arial,sans-serif;color:#7a756d}}
+@media print{
+:root,:root[data-theme]{color-scheme:light!important;--bg:#fff;--card:#fff;--line:#e5ddd0;--soft:#5e5a54;--ink:#2e2e2e}
+*{-webkit-print-color-adjust:exact;print-color-adjust:exact;box-shadow:none!important;animation:none!important}
+html,body{background:#fff}
+body{font-size:10.5pt;line-height:1.45}
+nav.scroll,.bar,.mapcol,.star,.tog,#shortlist,.scr{display:none!important}
+.po{display:block}
+.band{padding:0!important}
+.wrap{max-width:none}
+section.band,main.band{margin-top:16pt}
+header.band{padding:22pt 24pt!important;border-radius:14px}
+header .top{font-size:9.5pt;margin-bottom:14pt}
+h1{font-size:28pt;margin-bottom:8pt}
+header p{font-size:11.5pt;max-width:none}
+h2{font-size:19pt;color:var(--tf);margin-bottom:4pt;break-after:avoid}
+h2::after{content:"";display:block;width:42pt;height:3pt;border-radius:2pt;background:var(--acc);margin-top:6pt}
+.lede{font-size:10.5pt;margin-bottom:12pt;max-width:none}
+h3,.ph,.grp{break-after:avoid}
+.find{display:block}
+.fc{gap:9pt}
+.fc div{border:1px solid var(--line);border-left:4px solid var(--tf);border-radius:10px;padding:10pt 12pt}
+.fc b{font-size:12pt;margin-bottom:3pt}
+.fc p{font-size:10pt}
+.ok{margin-top:10pt;padding:12pt 16pt;border-radius:10px}
+.ok h3{font-size:13pt;margin-bottom:4pt}
+.ok ul{columns:2;column-gap:22pt}.ok li{margin:0 0 4pt;break-inside:avoid}
+#map-sec{break-before:page;margin-top:0}
 .grid{display:block}
-.panel{box-shadow:none;padding:0}
-.band{padding-block:16px}
-h2,h3,.ph{break-after:avoid}
-.op,.fc>div,.inc>div,.ph3>div,.prep>div,.ok,.figs li,.heard{break-inside:avoid}
-.fc div,.inc>div{box-shadow:none;border:1px solid var(--line)}
-#map-sec{break-before:page}
+.panel{padding:0;background:none;border-radius:0}
+.pa{margin-top:16pt}
+.pa:first-child{margin-top:4pt}
+.pa .ph{gap:10pt;padding-bottom:6pt;border-bottom:1.5px solid var(--line)}
+.pa .ph i{width:30px;height:30px}.pa .ph i svg{width:16px;height:16px}
+.pa .grp{margin:0;font-size:15pt;color:var(--ink)}
+.heard{margin:8pt 0 4pt;padding:8pt 12pt;border-radius:10px;background:#fbf1d6;break-inside:avoid}
+.heard b{font-size:9.5pt;text-transform:uppercase;letter-spacing:.06em;color:#8a6510}
+.heard p{font-size:10pt}
+.ol{columns:2;column-gap:20pt}
+.op{display:block;grid-template-columns:minmax(0,1fr);padding:6pt 0;break-inside:avoid}
+.op h3{font-size:11pt}
+.op p{margin:1pt 0 4pt;font-size:10pt}
+.chips{gap:4px}.chips span{font-size:8pt;padding:1px 7px;border-radius:9px}
+.sk{margin-top:8pt;padding:10pt 12pt;border-radius:10px;background:#eef5f8;break-inside:avoid}
+.sk div,.sk div:first-of-type{display:inline-block;vertical-align:top;width:47%;margin-right:3%;border-top:1px solid var(--line)}
+.sk h3{font-size:10.5pt;margin-bottom:2pt}
+.sk div{padding:5pt 0;break-inside:avoid}
+.sk b{font-size:10pt}.sk p{font-size:9.5pt}
+.kind,.need{font-size:8pt;padding:1px 7px}
+#setup{margin-top:22pt}
+#next{break-before:page;margin-top:0}
+.inc{grid-template-columns:repeat(2,minmax(0,1fr));gap:10pt}
+.inc>div{border:1px solid var(--line);border-top:4px solid var(--tf);border-radius:10px;padding:10pt 13pt;break-inside:avoid}
+.inc>div.flu{border-top-color:var(--acc)}
+.inc h3{font-size:13pt;margin-bottom:4pt}
+.inc p,.inc ul{font-size:9.5pt}.inc p{margin-bottom:4pt}.inc li{margin:1pt 0}
+.road{background:none;color:var(--ink)}
+.road .lede{color:var(--soft);opacity:1}
+.ph3{grid-template-columns:repeat(3,minmax(0,1fr));gap:10pt}
+.ph3>div{background:#fff;border:1.5px solid #ecd28c;border-radius:10px;padding:10pt 12pt;break-inside:avoid}
+.ph3 h3{font-size:13pt;color:var(--tf)}
+.ph3 small{font-size:9pt;color:var(--soft);opacity:1;margin-bottom:5pt}
+.ph3 ol{padding-left:16pt;font-size:9.5pt}.ph3 li{margin:2pt 0}
+.prep{margin-top:10pt}
+.prep>div{background:#f6f3ee;border-radius:10px;padding:10pt 14pt;break-inside:avoid}
+.prep h3{font-size:13pt;color:var(--tf);margin-bottom:4pt}
+.prep ul{columns:2;column-gap:22pt;font-size:9.5pt}.prep li{margin:0 0 4pt;break-inside:avoid}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
@@ -220,7 +277,8 @@ h2,h3,.ph{break-after:avoid}
 
 <main class="band" id="map-sec" style="padding-top:0"><div class="wrap">
   <h2>Your automation map</h2>
-  <p class="lede">You are at the centre, with the ten parts of the studio around you. Tap an area to see what we heard, the opportunities, and the Claude skills and agents that would do the work.</p>
+  <p class="lede scr">You are at the centre, with the ten parts of the studio around you. Tap an area to see what we heard, the opportunities, and the Claude skills and agents that would do the work.</p>
+  <p class="lede po">The ten parts of the studio, each with what we heard, every opportunity we found and the Claude skills and agents that would do the work. Ideas marked Recommended first are where we start. A quick win takes a day or less to set up, a medium idea about a week, and a bigger build a few weeks.</p>
   <div class="bar">
     <div class="seg" id="fl" role="group" aria-label="Filter ideas">
       <button type="button" id="f-all" data-f="all" aria-pressed="true">All ideas</button>
@@ -415,7 +473,7 @@ const E={q:'Quick win',m:'Medium',b:'Bigger build'},K={s:'Claude skill',a:'Custo
 const KEY='solstice-audit-picks';
 let stars;try{stars=new Set(JSON.parse(localStorage.getItem(KEY)||'[]'))}catch(e){stars=new Set()}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify([...stars]))}catch(e){}};
-let f='all',cur='events',every=false,undo=null;
+let f='all',cur='events',every=false,undo=null,pr=false;
 const $=id=>document.getElementById(id);
 const svgI=k=>'<svg viewBox="0 0 24 24" aria-hidden="true">'+I[k]+'</svg>';
 const starSvg='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.5 6 .7-4.4 4.1 1.2 6L12 16.9 6.6 19.8l1.2-6L3.4 9.7l6-.7z"/></svg>';
@@ -432,7 +490,8 @@ function draw(){
 A.forEach((a,i)=>{const n=$('n-'+a.id),c=a.items.filter(match).length;n.querySelector('.n').textContent=c;
 const on=!every&&a.id===cur;n.setAttribute('aria-pressed',on);n.classList.toggle('dim',c===0);$('l'+i).classList.toggle('on',on||every)});
 const p=$('panel');
-if(every){p.innerHTML='<div class="ph"><i>'+svgI('ad')+'</i><h2>Every area</h2></div><p class="heard"><b>Overview</b>'+A.reduce((s,a)=>s+a.items.filter(match).length,0)+' ideas across the studio. Tap a bubble to focus on one area.</p>'+A.map(a=>'<h3 class="grp">'+a.name+'</h3>'+list(a)+who(a)).join('')}
+if(pr){p.innerHTML=A.map(a=>'<div class="pa"><div class="ph"><i>'+svgI(a.k)+'</i><h3 class="grp">'+a.name+'</h3></div><div class="heard"><b>What we heard</b><p>'+a.heard+'</p></div><div class="ol">'+list(a)+'</div>'+who(a)+'</div>').join('')}
+else if(every){p.innerHTML='<div class="ph"><i>'+svgI('ad')+'</i><h2>Every area</h2></div><p class="heard"><b>Overview</b>'+A.reduce((s,a)=>s+a.items.filter(match).length,0)+' ideas across the studio. Tap a bubble to focus on one area.</p>'+A.map(a=>'<h3 class="grp">'+a.name+'</h3>'+list(a)+who(a)).join('')}
 else{const a=A.find(z=>z.id===cur);p.innerHTML='<div class="ph"><i>'+svgI(a.k)+'</i><h2>'+a.name+'</h2></div><div class="heard"><b>What we heard</b><p>'+a.heard+'</p></div><button type="button" class="tog" id="every">Show every area</button><h3 class="sub">Opportunities</h3>'+list(a)+who(a)}
 }
 function short(){const g=A.map(a=>[a,a.items.map((x,j)=>[x,a.id+'-'+j]).filter(z=>stars.has(z[1]))]).filter(z=>z[1].length);
@@ -446,8 +505,8 @@ const s=e.target.closest('.star');if(!s)return;const id=s.dataset.s;stars.has(id
 const on=stars.has(id);s.setAttribute('aria-pressed',on);s.setAttribute('aria-label',s.getAttribute('aria-label').replace(/^(Add to|Remove from)/,on?'Remove from':'Add to'));if(undo){undo=null;$('clear').textContent='Clear all'}short()});
 const say=t=>{$('msg').textContent=t};
 let pv=null;
-const toPrint=()=>{if(pv)return;pv={f,every,cur};f='all';every=true;draw()};
-const fromPrint=()=>{if(!pv)return;({f,every,cur}=pv);pv=null;draw()};
+const toPrint=()=>{if(pv)return;pv={f,every,cur,t:document.title};f='all';pr=true;document.title='Solstice Pilates AI audit by LaverageAI';draw()};
+const fromPrint=()=>{if(!pv)return;({f,every,cur}=pv);document.title=pv.t;pv=null;pr=false;draw()};
 addEventListener('beforeprint',toPrint);addEventListener('afterprint',fromPrint);
 let top=false;try{top=window.top===window.self}catch(e){top=false}
 if(top){$('pdf').hidden=false;$('pdf').addEventListener('click',()=>{toPrint();try{window.print()}catch(e){}})}
