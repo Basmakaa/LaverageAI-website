@@ -1,5 +1,8 @@
 import type { Metadata, Viewport } from "next";
+import Image from "next/image";
 
+import { GalleryCarousel } from "@/components/ui/GalleryCarousel";
+import { workshopPhotos, workshops } from "@/lib/content";
 import { site } from "@/lib/site";
 
 import { addOn, contact, contrasts, hero, packages, security, steps } from "./content";
@@ -201,6 +204,72 @@ export default function CorporateWorkshopsPage() {
             </p>
           </article>
           <p className="mt-4 text-sm text-faint">{addOn.note}</p>
+        </section>
+
+        <section className="mt-24" aria-label="Examples of workshops delivered">
+          <p className="text-xs font-semibold tracking-[0.16em] text-faint uppercase">
+            Example of workshops delivered
+          </p>
+          <h2 className="mt-5 max-w-3xl text-3xl leading-[1.1] font-semibold tracking-[-0.04em] sm:text-5xl">
+            Built for teams who are <span className="text-white/45">new to AI.</span>
+          </h2>
+          <p className="mt-5 max-w-2xl text-lg leading-relaxed text-muted">
+            Every session starts from the work your team already does. These are examples of teams
+            we have already helped.
+          </p>
+
+          <div className="mt-12">
+            {workshops.map((workshop) => (
+              <article
+                key={workshop.title}
+                className="group grid gap-8 border-t border-line py-12 transition-colors duration-300 hover:border-white/25 md:grid-cols-[auto_minmax(0,1fr)] md:items-start md:gap-12"
+              >
+                <div
+                  className="flex size-[4.5rem] shrink-0 items-center justify-center overflow-hidden border border-line transition duration-500 group-hover:border-white/30 sm:size-24"
+                  style={{
+                    padding: workshop.logoBox?.padding ?? "12px",
+                    background: workshop.logoBox?.background ?? "rgba(255,255,255,0.96)",
+                  }}
+                >
+                  <Image
+                    src={workshop.logo}
+                    alt={workshop.logoAlt}
+                    width={workshop.logo.includes("einc") ? 256 : 844}
+                    height={workshop.logo.includes("einc") ? 256 : 770}
+                    quality={100}
+                    unoptimized
+                    className={
+                      workshop.logoBox?.fit === "cover"
+                        ? "h-full w-full object-cover"
+                        : "h-auto w-auto max-h-full max-w-full object-contain"
+                    }
+                  />
+                </div>
+                <div>
+                  <p className="text-xs font-semibold tracking-[0.18em] text-faint uppercase">
+                    {workshop.audience}
+                  </p>
+                  <h3 className="mt-2 text-2xl font-semibold tracking-[-0.03em] text-balance sm:text-3xl">
+                    {workshop.title}
+                  </h3>
+                  <p className="mt-5 max-w-2xl text-base leading-relaxed text-muted">
+                    {workshop.description}
+                  </p>
+                  <p className="mt-6 text-sm text-faint">{workshop.topics.join(" / ")}</p>
+                </div>
+              </article>
+            ))}
+          </div>
+
+          <div className="mt-8 border-t border-line pt-16">
+            <p className="text-xs font-semibold tracking-[0.16em] text-faint uppercase">
+              From the room
+            </p>
+            <h3 className="mt-3 text-2xl font-semibold tracking-[-0.03em] sm:text-3xl">
+              Real workshops, real teams
+            </h3>
+            <GalleryCarousel photos={workshopPhotos} />
+          </div>
         </section>
 
         <section className="mt-24">
