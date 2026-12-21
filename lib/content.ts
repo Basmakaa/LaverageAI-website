@@ -219,6 +219,17 @@ export const testimonials: Testimonial[] = [
     quote:
       "Thank you Basma, that was amazing!! Thank you so much for your time and for explaining everything so clearly and simply 🩷🙏 Everyone is so excited!!",
   },
+  {
+    name: "Azia Mery",
+    title: "Founder of HerDailyInvest",
+    quote: "I learned so much!!! Will be back for a second one",
+  },
+  {
+    name: "Angel Manocha",
+    title: "President of Management Technology Association at University of Toronto",
+    quote:
+      "The session was amazing and the content was very helpful. Basma did a great job handling questions and being hands-on, helping all the business owners in the room. I will definitely schedule a more advanced session!",
+  },
 ];
 
 export const faqs: FaqItem[] = [
