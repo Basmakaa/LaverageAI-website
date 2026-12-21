@@ -134,6 +134,11 @@ export const workshops: Workshop[] = [
 ];
 
 export const workshopPhotos: GalleryPhoto[] = [
+  {
+    src: "/gallery/workshop-14.jpg",
+    alt: "Basma at the LaverageAI x Anthropic Claude Cowork workshop",
+    objectPosition: "center 20%",
+  },
   { src: "/gallery/workshop-01.jpg", alt: "Workshop Q and A with attendees and laptops in the room" },
   {
     src: "/gallery/workshop-15.jpg",
@@ -182,11 +187,6 @@ export const workshopPhotos: GalleryPhoto[] = [
     alt: "Two speakers with microphones at a LaverageAI workshop",
   },
   { src: "/gallery/workshop-08.jpg", alt: "Basma coaching a participant during a live session" },
-  {
-    src: "/gallery/workshop-14.jpg",
-    alt: "Basma at the LaverageAI x Anthropic Claude Cowork workshop",
-    objectPosition: "center 20%",
-  },
   { src: "/gallery/workshop-06.jpg", alt: "Hands on guidance during a workshop exercise" },
   {
     src: "/gallery/workshop-09.jpg",
