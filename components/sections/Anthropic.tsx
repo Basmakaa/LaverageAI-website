@@ -37,8 +37,8 @@ export function Anthropic() {
               Selected by <span className="text-white/40">Anthropic</span>
             </h2>
             <p className="mt-5 max-w-2xl text-base leading-relaxed text-muted sm:text-lg">
-              LaverageAI is an approved Anthropic SMB training organization and a member of the
-              Claude Partner Network. Through Anthropic’s SMB program, we work directly with the
+              LaverageAI is an approved Anthropic SMB organization and part of the Claude
+              Partner Network. Through Anthropic’s SMB program, we work directly with the
               Anthropic team to deliver hands-on workshops, provide access to exclusive resources
               and complimentary Claude Max credits, and help small and medium-sized businesses adopt
               AI with confidence and achieve measurable results.
