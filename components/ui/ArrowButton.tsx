@@ -3,15 +3,17 @@ type ArrowButtonProps = {
   label: string;
   onClick: () => void;
   className?: string;
+  disabled?: boolean;
 };
 
-export function ArrowButton({ direction, label, onClick, className }: ArrowButtonProps) {
+export function ArrowButton({ direction, label, onClick, className, disabled }: ArrowButtonProps) {
   return (
     <button
       type="button"
       aria-label={label}
       onClick={onClick}
-      className={`grid size-11 place-items-center transition-colors duration-300 ${className ?? "text-faint hover:text-fg"}`}
+      disabled={disabled}
+      className={`grid size-11 place-items-center transition-colors duration-300 disabled:pointer-events-none disabled:opacity-25 ${className ?? "text-faint hover:text-fg"}`}
     >
       <svg
         viewBox="0 0 24 24"
