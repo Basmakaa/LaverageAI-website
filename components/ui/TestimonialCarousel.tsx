@@ -20,14 +20,17 @@ function TestimonialCard({
   item,
   index,
   total,
+  expanded,
+  onToggle,
 }: {
   item: Testimonial;
   index: number;
   total: number;
+  expanded: boolean;
+  onToggle: () => void;
 }) {
-  const [expanded, setExpanded] = useState(false);
   const expandable = isLongQuote(item.quote);
-  const toggle = () => setExpanded((value) => !value);
+  const toggle = onToggle;
 
   return (
     <div
@@ -130,6 +133,22 @@ export function TestimonialCarousel({ items }: { items: Testimonial[] }) {
   }, []);
 
   const { visible, firstIndex, atStart, atEnd, measured } = metrics;
+
+  // Expanded cards live here (not in each card) so they can all snap back to
+  // their collapsed state as soon as the carousel slides to another position.
+  const [expandedNames, setExpandedNames] = useState<ReadonlySet<string>>(new Set());
+  const toggleExpanded = useCallback((name: string) => {
+    setExpandedNames((prev) => {
+      const next = new Set(prev);
+      if (!next.delete(name)) next.add(name);
+      return next;
+    });
+  }, []);
+
+  useEffect(() => {
+    setExpandedNames((prev) => (prev.size === 0 ? prev : new Set()));
+  }, [firstIndex]);
+
   const lastStart = Math.max(0, items.length - visible);
   const pageCount = Math.max(1, Math.ceil(items.length / visible));
   const activePage = firstIndex >= lastStart ? pageCount - 1 : Math.floor(firstIndex / visible);
@@ -146,7 +165,14 @@ export function TestimonialCarousel({ items }: { items: Testimonial[] }) {
         className="flex snap-x snap-mandatory items-stretch gap-6 overflow-x-auto overscroll-x-contain [scrollbar-width:none] focus-visible:outline-1 focus-visible:outline-offset-4 focus-visible:outline-white/40 [&::-webkit-scrollbar]:hidden"
       >
         {items.map((item, i) => (
-          <TestimonialCard key={item.name} item={item} index={i} total={items.length} />
+          <TestimonialCard
+            key={item.name}
+            item={item}
+            index={i}
+            total={items.length}
+            expanded={expandedNames.has(item.name)}
+            onToggle={() => toggleExpanded(item.name)}
+          />
         ))}
       </div>
 
