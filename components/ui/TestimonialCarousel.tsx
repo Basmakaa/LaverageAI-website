@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 
 import { ArrowButton } from "@/components/ui/ArrowButton";
-import { ExpandableQuote } from "@/components/ui/ExpandableQuote";
+import { ExpandableQuote, isLongQuote } from "@/components/ui/ExpandableQuote";
 import type { Testimonial } from "@/types";
 
 type Metrics = {
@@ -15,6 +15,51 @@ type Metrics = {
 };
 
 const INITIAL: Metrics = { visible: 1, firstIndex: 0, atStart: true, atEnd: false, measured: false };
+
+function TestimonialCard({
+  item,
+  index,
+  total,
+}: {
+  item: Testimonial;
+  index: number;
+  total: number;
+}) {
+  const [expanded, setExpanded] = useState(false);
+  const expandable = isLongQuote(item.quote);
+  const toggle = () => setExpanded((value) => !value);
+
+  return (
+    <div
+      role="group"
+      aria-roledescription="slide"
+      aria-label={`${index + 1} of ${total}`}
+      onClick={() => {
+        // Clicking anywhere on the card toggles it, but not while selecting text.
+        if (expandable && !window.getSelection()?.toString()) toggle();
+      }}
+      className={`group relative flex min-w-0 basis-full shrink-0 snap-start flex-col border border-line bg-card/40 p-7 pt-14 transition-colors duration-500 hover:border-white/20 sm:p-9 sm:pt-16 md:basis-[calc((100%-1.5rem)/2)] ${
+        expandable ? "cursor-pointer" : ""
+      }`}
+    >
+      <span
+        aria-hidden="true"
+        className="absolute top-3 left-6 text-7xl leading-none font-semibold text-white/10 transition-colors duration-500 select-none group-hover:text-white/25 sm:left-8"
+      >
+        “
+      </span>
+      <blockquote className="flex flex-1 flex-col">
+        <ExpandableQuote quote={item.quote} expanded={expanded} onToggle={toggle} />
+        <footer className="mt-auto pt-6">
+          <cite className="not-italic">
+            <span className="block font-medium text-fg">{item.name}</span>
+            <span className="mt-1 block text-sm text-faint">{item.title}</span>
+          </cite>
+        </footer>
+      </blockquote>
+    </div>
+  );
+}
 
 export function TestimonialCarousel({ items }: { items: Testimonial[] }) {
   const scrollerRef = useRef<HTMLDivElement>(null);
@@ -101,29 +146,7 @@ export function TestimonialCarousel({ items }: { items: Testimonial[] }) {
         className="flex snap-x snap-mandatory items-stretch gap-6 overflow-x-auto overscroll-x-contain [scrollbar-width:none] focus-visible:outline-1 focus-visible:outline-offset-4 focus-visible:outline-white/40 [&::-webkit-scrollbar]:hidden"
       >
         {items.map((item, i) => (
-          <div
-            key={item.name}
-            role="group"
-            aria-roledescription="slide"
-            aria-label={`${i + 1} of ${items.length}`}
-            className="group relative flex min-w-0 basis-full shrink-0 snap-start flex-col border border-line bg-card/40 p-7 pt-14 transition-colors duration-500 hover:border-white/20 sm:p-9 sm:pt-16 md:basis-[calc((100%-1.5rem)/2)]"
-          >
-            <span
-              aria-hidden="true"
-              className="absolute top-3 left-6 text-7xl leading-none font-semibold text-white/10 transition-colors duration-500 select-none group-hover:text-white/25 sm:left-8"
-            >
-              “
-            </span>
-            <blockquote className="flex flex-1 flex-col">
-              <ExpandableQuote quote={item.quote} />
-              <footer className="mt-auto pt-6">
-                <cite className="not-italic">
-                  <span className="block font-medium text-fg">{item.name}</span>
-                  <span className="mt-1 block text-sm text-faint">{item.title}</span>
-                </cite>
-              </footer>
-            </blockquote>
-          </div>
+          <TestimonialCard key={item.name} item={item} index={i} total={items.length} />
         ))}
       </div>
 

@@ -1,13 +1,22 @@
 "use client";
 
-import { useId, useState } from "react";
+import { useId } from "react";
 
 const COLLAPSE_THRESHOLD = 260;
 
-export function ExpandableQuote({ quote }: { quote: string }) {
-  const [expanded, setExpanded] = useState(false);
+export function isLongQuote(quote: string) {
+  return quote.length > COLLAPSE_THRESHOLD;
+}
+
+type ExpandableQuoteProps = {
+  quote: string;
+  expanded: boolean;
+  onToggle: () => void;
+};
+
+export function ExpandableQuote({ quote, expanded, onToggle }: ExpandableQuoteProps) {
   const id = useId();
-  const isLong = quote.length > COLLAPSE_THRESHOLD;
+  const isLong = isLongQuote(quote);
 
   return (
     <>
@@ -24,7 +33,11 @@ export function ExpandableQuote({ quote }: { quote: string }) {
           type="button"
           aria-expanded={expanded}
           aria-controls={id}
-          onClick={() => setExpanded((value) => !value)}
+          onClick={(event) => {
+            // The whole card toggles on click too, so stop this from toggling twice.
+            event.stopPropagation();
+            onToggle();
+          }}
           className="mt-3 cursor-pointer self-start text-sm font-medium text-fg underline underline-offset-4 decoration-white/30 transition-colors hover:decoration-white"
         >
           {expanded ? "Read less" : "Read more"}
