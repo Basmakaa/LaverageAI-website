@@ -230,6 +230,12 @@ export const testimonials: Testimonial[] = [
     quote:
       "The session was amazing and the content was very helpful. Basma did a great job handling questions and being hands-on, helping all the business owners in the room. I will definitely schedule a more advanced session!",
   },
+  {
+    name: "Pradnya Gade",
+    title: "Founder of Added Interiors",
+    quote:
+      "As someone who doesn’t necessarily use AI as extensively as today’s world encourages us to, especially when it comes to automating everyday business tasks, this workshop was genuinely helpful and informative. So many practical takeaways and things I’m excited to start implementing!",
+  },
 ];
 
 export const faqs: FaqItem[] = [
