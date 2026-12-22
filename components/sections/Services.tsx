@@ -12,20 +12,20 @@ const pathways = [
     icon: <StrategyIcon />,
   },
   {
-    title: "Corporate Workshop",
-    description:
-      "Empower your team with practical AI skills for immediate business impact.",
-    href: "/#workshops",
-    label: "See workshops",
-    icon: <TrainingIcon />,
-  },
-  {
     title: "Agents & Automation",
     description:
       "Accelerate growth by automating key processes with tailored AI solutions, using the tools you already have as much as possible.",
     href: "/#contact",
     label: "Talk to us",
     icon: <BuildIcon />,
+  },
+  {
+    title: "Corporate Workshop",
+    description:
+      "Empower your team with practical AI skills for immediate business impact.",
+    href: "/#workshops",
+    label: "See workshops",
+    icon: <TrainingIcon />,
   },
 ];
 
