@@ -62,7 +62,7 @@ export const packages = [
       "Two-hour hands-on session, in person or online",
       "Your business profile and brand voice set up",
       "Up to 6 tools connected, such as email, calendar and files",
-      "2 to 3 workflows implemented for you based on the audit",
+      "2 to 3 workflows with AI agents implemented for you based on the audit",
       "Each workflow tested on your own data before I leave",
       "One-page cheat sheet for daily use",
       "Written safe-use rules and a PIPEDA privacy check",
