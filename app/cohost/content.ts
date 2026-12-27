@@ -33,16 +33,6 @@ export const benefits = {
   ],
 };
 
-export const longTerm = {
-  title: "Long term",
-  text: "If the first session goes well, we can add you officially to LaverageAI. You could then:",
-  items: [
-    "Become a certified trainer and host workshops with more freedom",
-    "Get access to the Claude Partner Network, currently open only to North American organizations",
-    "Use the Partner Academy and take the certification exams",
-  ],
-};
-
 export const detailsTitle = "How it works";
 
 export const details = [

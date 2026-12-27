@@ -4,7 +4,7 @@ import { TallyForm } from "@/components/sections/TallyForm";
 import { ButtonLink } from "@/components/ui/Button";
 import { site } from "@/lib/site";
 
-import { about, benefits, details, detailsTitle, hero, longTerm, tallyFormId } from "./content";
+import { about, benefits, details, detailsTitle, hero, tallyFormId } from "./content";
 
 const pagePath = "/cohost";
 const title = "Co-host a free AI workshop";
@@ -64,15 +64,6 @@ export default function CohostPage() {
           </ButtonLink>
 
           <InfoList title={benefits.title} items={benefits.items} />
-          <div className="mt-6 rounded-[1.15rem] border border-line bg-card p-6">
-            <h3 className="text-lg font-semibold tracking-[-0.03em]">{longTerm.title}</h3>
-            <p className="mt-2 max-w-xl text-base leading-relaxed text-muted">{longTerm.text}</p>
-            <ul className="mt-3 grid max-w-xl list-disc gap-2 pl-5 text-base leading-relaxed text-muted">
-              {longTerm.items.map((item) => (
-                <li key={item}>{item}</li>
-              ))}
-            </ul>
-          </div>
           <InfoList title={detailsTitle} items={details} />
 
           <p className="mt-8 max-w-xl text-sm leading-relaxed text-faint">{about}</p>
