@@ -29,6 +29,10 @@ export default function PrivacyPage() {
       <p>We collect only what we need to respond to you and run an engagement:</p>
       <ul>
         <li>Name, email, company, and message when you use the contact form</li>
+        <li>
+          Your answers on the workshop co-hosting form, such as your name, email, title, location,
+          social profiles, and the contact details of anyone you suggest with their permission
+        </li>
         <li>Name, email, and booking details when you schedule a discovery call</li>
         <li>Technical logs that our host may store, such as IP address and browser type</li>
       </ul>
