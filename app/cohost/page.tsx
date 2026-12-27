@@ -4,7 +4,7 @@ import { TallyForm } from "@/components/sections/TallyForm";
 import { ButtonLink } from "@/components/ui/Button";
 import { site } from "@/lib/site";
 
-import { about, details, hero, tallyFormId } from "./content";
+import { about, benefits, details, detailsTitle, hero, tallyFormId } from "./content";
 
 const pagePath = "/cohost";
 const title = "Co-host a free AI workshop";
@@ -30,6 +30,22 @@ export const metadata: Metadata = {
   },
 };
 
+function InfoList({ title, items }: { title: string; items: { title: string; text: string }[] }) {
+  return (
+    <section className="mt-14">
+      <h2 className="text-2xl font-semibold tracking-[-0.03em] sm:text-3xl">{title}</h2>
+      <dl className="mt-6 grid gap-6">
+        {items.map((item) => (
+          <div key={item.title} className="border-t border-line pt-6">
+            <dt className="text-lg font-semibold tracking-[-0.03em]">{item.title}</dt>
+            <dd className="mt-2 max-w-xl text-base leading-relaxed text-muted">{item.text}</dd>
+          </div>
+        ))}
+      </dl>
+    </section>
+  );
+}
+
 export default function CohostPage() {
   return (
     <div className="pt-28 pb-section-sm sm:pt-36 sm:pb-section">
@@ -47,14 +63,8 @@ export default function CohostPage() {
             {hero.cta}
           </ButtonLink>
 
-          <dl className="mt-12 grid gap-6">
-            {details.map((item) => (
-              <div key={item.title} className="border-t border-line pt-6">
-                <dt className="text-lg font-semibold tracking-[-0.03em]">{item.title}</dt>
-                <dd className="mt-2 max-w-xl text-base leading-relaxed text-muted">{item.text}</dd>
-              </div>
-            ))}
-          </dl>
+          <InfoList title={benefits.title} items={benefits.items} />
+          <InfoList title={detailsTitle} items={details} />
 
           <p className="mt-8 max-w-xl text-sm leading-relaxed text-faint">{about}</p>
         </div>

@@ -11,6 +11,30 @@ export const hero = {
   cta: "Tell us about you",
 };
 
+export const benefits = {
+  title: "What’s in it for you",
+  items: [
+    {
+      title: "Consultants and AI agencies",
+      text: "Co-hosting can bring you clients, and any clients who come out of your workshops are yours.",
+    },
+    {
+      title: "Communities and organizations",
+      text: "A free workshop is a good incentive for people to join your community.",
+    },
+    {
+      title: "Bigger organizations",
+      text: "It’s a good way to have an impact.",
+    },
+    {
+      title: "Already running workshops?",
+      text: "You can now offer free Claude credits to eligible attendees.",
+    },
+  ],
+};
+
+export const detailsTitle = "How it works";
+
 export const details = [
   {
     title: "What a workshop covers",
