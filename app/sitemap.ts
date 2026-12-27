@@ -8,12 +8,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     { url: site.url, lastModified, changeFrequency: "monthly", priority: 1 },
     {
-      url: `${site.url}/claude-editor-instructions`,
-      lastModified,
-      changeFrequency: "monthly",
-      priority: 0.6,
-    },
-    {
       url: `${site.url}/cohost`,
       lastModified,
       changeFrequency: "monthly",
