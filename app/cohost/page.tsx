@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 
-import { CohostForm } from "@/components/sections/CohostForm";
+import { TallyForm } from "@/components/sections/TallyForm";
 import { ButtonLink } from "@/components/ui/Button";
 import { site } from "@/lib/site";
 
-import { about, details, hero } from "./content";
+import { about, details, hero, tallyFormId } from "./content";
 
 const pagePath = "/cohost";
 const title = "Co-host a free AI workshop";
@@ -63,7 +63,7 @@ export default function CohostPage() {
           <h2 className="mb-6 text-2xl font-semibold tracking-[-0.03em] sm:text-3xl">
             {hero.cta}
           </h2>
-          <CohostForm />
+          <TallyForm formId={tallyFormId} title="Workshop co-hosting form" />
         </section>
       </div>
     </div>

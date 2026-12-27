@@ -47,7 +47,8 @@ export default function PrivacyPage() {
 
       <h2>Who we share it with</h2>
       <p>
-        Messages sent through the site are delivered to {site.email} using FormSubmit. Discovery
+        Messages sent through the site are delivered to {site.email} using FormSubmit. Answers to
+        the workshop co-hosting form are collected and stored in Tally. Discovery
         calls are booked through Calendly. The website is hosted on Vercel. Those providers process
         data on our behalf under their own terms. We do not share your information for advertising.
       </p>

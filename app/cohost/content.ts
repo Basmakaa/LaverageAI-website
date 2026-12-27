@@ -1,4 +1,7 @@
-/** Edit the co-hosting page copy here. The form's questions live in lib/cohost.ts and CohostForm. */
+/** Edit the co-hosting page copy here. The form's questions are edited in Tally. */
+
+/** The last part of the form's Tally link, https://tally.so/r/<id>. */
+export const tallyFormId = "4aje6A";
 
 export const hero = {
   eyebrow: "Workshop co-hosting collabs",
