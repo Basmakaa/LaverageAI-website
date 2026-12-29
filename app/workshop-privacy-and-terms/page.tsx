@@ -76,9 +76,10 @@ export default function WorkshopPrivacyAndTermsPage() {
 
       <h2>Information sharing with partners</h2>
       <p>
-        LaverageAI may share relevant registration and attendance information with authorised event
-        co-hosts and partners, including DeployShoft, for the purposes of participant selection,
-        event coordination, and workshop delivery.
+        If a workshop, event, or training program is co-hosted, the co-hosts will have access to
+        your information. LaverageAI may share relevant registration and attendance information
+        with authorised event co-hosts and partners, including DeployShift, for the purposes of
+        participant selection, event coordination, and workshop delivery.
       </p>
       <p>
         Participant information, including names, email addresses, and attendance records, may also

@@ -37,11 +37,12 @@ export default function TermsPage() {
       <p>
         If you register for or attend a workshop, event, or training program organised or co-hosted
         by LaverageAI, the{" "}
-        <a href="/workshop-privacy-and-terms">Workshop Privacy and Terms</a> apply. Submitting a
-        registration does not guarantee a place. Please share only general descriptions of your
-        business and automation needs, and do not submit confidential business information,
-        customer data, financial records, passwords, or other sensitive information through
-        registration forms or during workshop demonstrations.
+        <a href="/workshop-privacy-and-terms">Workshop Privacy and Terms</a> apply. If the program
+        is co-hosted, the co-hosts will have access to your information. Submitting a registration
+        does not guarantee a place. Please share only general descriptions of your business and
+        automation needs, and do not submit confidential business information, customer data,
+        financial records, passwords, or other sensitive information through registration forms or
+        during workshop demonstrations.
       </p>
 
       <h2>Client materials</h2>

@@ -60,10 +60,11 @@ export default function PrivacyPage() {
         complimentary subscriptions or promotional benefits through Anthropic.
       </p>
       <p>
-        We may share relevant registration and attendance information with authorised co-hosts and
-        partners, and with Anthropic where needed to verify eligibility or administer promotional
-        benefits. We do not sell personal information. Marketing communications require separate,
-        voluntary consent. Full details are on the{" "}
+        If a workshop is co-hosted, the co-hosts will have access to your information. We may
+        share relevant registration and attendance information with authorised co-hosts and
+        partners, including DeployShift, and with Anthropic where needed to verify eligibility or
+        administer promotional benefits. We do not sell personal information. Marketing
+        communications require separate, voluntary consent. Full details are on the{" "}
         <a href="/workshop-privacy-and-terms">Workshop Privacy and Terms</a> page.
       </p>
 
