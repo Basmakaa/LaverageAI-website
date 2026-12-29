@@ -12,5 +12,5 @@ export const site = {
   /** Public legal status. Replace with the registered entity name when you have it. */
   legalName: "LaverageAI",
   incorporated: true,
-  policiesUpdated: "15 November 2026",
+  policiesUpdated: "28 December 2026",
 } as const;

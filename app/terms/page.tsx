@@ -15,7 +15,9 @@ export default function TermsPage() {
       <p>
         These terms govern your use of {site.url.replace("https://", "")}. {site.legalName} is an
         incorporated company. Workshops, training, and implementation are provided under a separate
-        agreement once we confirm scope and fees.
+        agreement once we confirm scope and fees. Registration for workshops, events, and training
+        programs organised or co-hosted by LaverageAI is also covered by our{" "}
+        <a href="/workshop-privacy-and-terms">Workshop Privacy and Terms</a>.
       </p>
 
       <h2>The website</h2>
@@ -29,6 +31,17 @@ export default function TermsPage() {
       <p>
         Sending a message or booking a discovery call does not create a contract. A paid engagement
         starts only when both sides agree the work, the fee, and how we will handle your data.
+      </p>
+
+      <h2>Workshops, events, and training programs</h2>
+      <p>
+        If you register for or attend a workshop, event, or training program organised or co-hosted
+        by LaverageAI, the{" "}
+        <a href="/workshop-privacy-and-terms">Workshop Privacy and Terms</a> apply. Submitting a
+        registration does not guarantee a place. Please share only general descriptions of your
+        business and automation needs, and do not submit confidential business information,
+        customer data, financial records, passwords, or other sensitive information through
+        registration forms or during workshop demonstrations.
       </p>
 
       <h2>Client materials</h2>

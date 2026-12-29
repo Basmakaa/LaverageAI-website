@@ -257,6 +257,7 @@
   margin-top: 2.75rem;
   font-size: 1.35rem;
   letter-spacing: -0.03em;
+  color: var(--color-fg);
 }
 
 .legal-body p + p,

@@ -13,6 +13,7 @@ export const navLinks: NavLink[] = [
 export const legalLinks: NavLink[] = [
   { label: "Privacy", href: "/privacy" },
   { label: "Terms", href: "/terms" },
+  { label: "Workshop privacy", href: "/workshop-privacy-and-terms" },
 ];
 
 export const services: Service[] = [

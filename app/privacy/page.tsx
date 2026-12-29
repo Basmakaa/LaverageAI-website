@@ -36,6 +36,12 @@ export default function PrivacyPage() {
         <li>Name, email, and booking details when you schedule a discovery call</li>
         <li>Technical logs that our host may store, such as IP address and browser type</li>
       </ul>
+      <p>
+        When you register for a workshop, event, or training program, we also collect information
+        needed to assess applications, deliver the session, and administer related benefits. That
+        collection is described in our{" "}
+        <a href="/workshop-privacy-and-terms">Workshop Privacy and Terms</a>.
+      </p>
       <p>We do not create user accounts, and we do not sell personal information.</p>
 
       <h2>How we use it</h2>
@@ -45,12 +51,29 @@ export default function PrivacyPage() {
         <li>To keep the website secure and working</li>
       </ul>
 
+      <h2>Workshops, events, and training programs</h2>
+      <p>
+        If you register for a workshop, event, or training program organised or co-hosted by
+        LaverageAI, we may collect professional and business details, language preferences,
+        eligibility information, and attendance records. We use that information to select
+        participants, tailor the session, communicate logistics, and, where relevant, facilitate
+        complimentary subscriptions or promotional benefits through Anthropic.
+      </p>
+      <p>
+        We may share relevant registration and attendance information with authorised co-hosts and
+        partners, and with Anthropic where needed to verify eligibility or administer promotional
+        benefits. We do not sell personal information. Marketing communications require separate,
+        voluntary consent. Full details are on the{" "}
+        <a href="/workshop-privacy-and-terms">Workshop Privacy and Terms</a> page.
+      </p>
+
       <h2>Who we share it with</h2>
       <p>
         Messages sent through the site are delivered to {site.email} using FormSubmit. Answers to
         the workshop co-hosting form are collected and stored in Tally. Discovery
         calls are booked through Calendly. The website is hosted on Vercel. Those providers process
-        data on our behalf under their own terms. We do not share your information for advertising.
+        data on our behalf under their own terms. Workshop sharing is described above. We do not
+        share your information for advertising.
       </p>
 
       <h2>Cookies</h2>
@@ -63,8 +86,10 @@ export default function PrivacyPage() {
       <h2>How long we keep it</h2>
       <p>
         Enquiry emails and booking records are kept only as long as we need them to respond, run
-        the work, or meet a legal obligation. You can ask us to delete your information, unless we
-        still need it for a contract, invoice, or the law.
+        the work, or meet a legal obligation. Workshop registration and attendance records are kept
+        as described in our <a href="/workshop-privacy-and-terms">Workshop Privacy and Terms</a>.
+        You can ask us to delete your information, unless we still need it for a contract, invoice,
+        or the law.
       </p>
 
       <h2>Your choices</h2>
